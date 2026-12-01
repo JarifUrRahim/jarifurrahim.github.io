@@ -1,20 +1,25 @@
-# jarifurrahim.github.io
+# Architecture of cognitive engineering
 
-A small static identity and professional-profile hub for **G. K. M. Jarif Ur Rahim**. The repository contains public-facing profile content and an `llms.txt` context file; it is not a client-project codebase or a production application.
+An experience-first, single-page portfolio for **G. K. M. Jarif Ur Rahim**, published with GitHub Pages and intended for `https://www.jarifurrahim.one/`.
 
-## Scope and status
+## Experience
 
-This repository is a static personal identity site. Its profile links and machine-readable context can help visitors and automated systems understand the public record, but the presence of `llms.txt`, profile links, or structured data does not guarantee that a crawler will fetch, index, rank, or use the content in an AI answer.
+The page leads with an interactive, six-part model—question, signal, model, interface, feedback, and impact—then lets visitors test orientation, clarity, and agency lenses, move through a working pattern, and inspect selected project records. It keeps the architect's biography secondary to the visitor journey.
 
-This site is separate from the source repositories for [Daily News Bagerhat](https://jarifurrahim.one/projects/dailynewsbagerhat) and [Fluent Learner](https://jarifurrahim.one/projects/fluent-learner). Those client-project records are published in the portfolio; this identity-hub repository is not their source code.
+The visual model uses Three.js when WebGL is available and falls back to a 2D canvas. Labeled controls provide an accessible alternative to dragging; reduced-motion preferences are respected. There is no autoplay audio, sign-in requirement, or analytics tracking script.
 
-## Author and identity references
+## Status and source links
 
-**Maintainer:** G. K. M. Jarif Ur Rahim — **Cognitive System Architect**.
+- **AgentOS:** public Python prototype / open-source repository: <https://github.com/JarifUrRahim/AgentOS>
+- **Fluent Learner:** documented client delivery: <https://jarifurrahim.one/projects/fluent-learner>
+- **Daily News Bagerhat:** client project case study: <https://jarifurrahim.one/projects/dailynewsbagerhat>
 
-- [GitHub profile](https://github.com/JarifUrRahim)
-- [Professional portfolio](https://jarifurrahim.one/)
-- [Project case studies](https://jarifurrahim.one/projects)
-- **Google Knowledge Graph reference (provided by the author; association not independently verified):** [KGMID `/g/11z1lszj5x`](https://www.google.com/search?kgmid=/g/11z1lszj5x)
+The site intentionally distinguishes a prototype from a documented client delivery. Project summaries are pointers to their own public sources, not independent verification of every claim.
 
-The Google URL is an author-provided identity reference only; it does not establish ownership of a project or guarantee crawling, indexing, or ranking.
+## Search and agent-readable metadata
+
+The repository includes a canonical URL, Open Graph/Twitter card fields, Schema.org JSON-LD, `robots.txt`, `sitemap.xml`, `llms.txt`, and `llms-full.txt`. These help describe and discover the page; they do not guarantee search ranking or AI citations.
+
+## Publishing
+
+GitHub Pages publishes the `main` branch from the repository root. The requested custom host is `www.jarifurrahim.one`; the apex `jarifurrahim.one` remains a separate site and will be left unchanged.

@@ -1,0 +1,58 @@
+# Architecture of cognitive engineering — full text context
+
+Canonical URL: https://www.jarifurrahim.one/
+
+## What this page is
+
+A one-page, experience-first portfolio designed as an interactive field test. Its main subject is the visitor's experience of moving through questions, models, interfaces, and evidence. It is not intended to be a long autobiographical profile.
+
+The visual model connects six stages:
+
+1. Question — identify what a person needs to understand, decide, or do.
+2. Signal — notice which details matter in a specific context.
+3. Model — make relationships visible so people can reason about them.
+4. Interface — show what a system can do, where it is uncertain, and what comes next.
+5. Feedback — observe use and revise the design.
+6. Impact — consider whether the system opened a useful possibility for the person using it.
+
+This is a design lens, not a universal cognitive model or a claim that all systems follow one fixed sequence. The page includes interactive prompts about orientation, clarity, and human agency; a working pattern of thinking, modeling, prototyping, and learning; and notes about inspecting evidence and reading project status.
+
+## Selected work
+
+### AgentOS
+
+A traceable Python prototype for safety-aware agent orchestration. The public GitHub profile describes approvals, audit, workspace snapshots, and integration boundaries. The site labels it a prototype / open-source project, not a shipped client product.
+
+Source: https://github.com/JarifUrRahim/AgentOS
+
+### Fluent Learner
+
+An education-commerce system for IELTS coaching. The public case study describes reframing a WhatsApp-led enrollment workflow around a structured system, including an enrollment flow, payment review, an admin dashboard, and student records. The portfolio labels this a documented client delivery.
+
+Source: https://jarifurrahim.one/projects/fluent-learner
+
+### Daily News Bagerhat
+
+A regional news portal project for Bagerhat, described in the public case study as including regional coverage, news categories, a breaking-news ticker, editorial team information, mobile-responsive design, and regional search optimization. The portfolio labels this a client project and links to a live project.
+
+Source: https://jarifurrahim.one/projects/dailynewsbagerhat
+
+## Person and public references
+
+The page identifies G. K. M. Jarif Ur Rahim by his stated professional title, Cognitive System Architect and Engineer, and as an educator and founder of Rashik – The Awakening. The page keeps this context secondary to the visitor experience.
+
+- Portfolio: https://jarifurrahim.one/
+- GitHub: https://github.com/JarifUrRahim
+- Google Developer profile: https://g.dev/Gkmjarifurrahim
+- ORCID: https://orcid.org/0009-0004-0763-322X
+- LinkedIn: https://www.linkedin.com/in/jarifurrahim/
+- YouTube: https://www.youtube.com/@JarifUrRahim
+- Rashik – The Awakening: https://www.rashik.org/
+
+The profile and project links are provided so readers can follow context to the source. A self-published description or structured data does not itself amount to independent verification of every claim.
+
+## Technical and accessibility notes
+
+The site is a static GitHub Pages page. The interactive constellation uses Three.js when the browser supports the required WebGL capabilities; a lightweight 2D canvas fallback and accessible labeled controls are provided. Motion is reduced when the visitor's operating-system preference requests reduced motion. The page uses no autoplay audio, account requirement, or analytics tracking script. Interactive selections are handled in the browser.
+
+The page publishes Open Graph and Twitter card metadata, a canonical URL, JSON-LD for the website, page, person, and organization, a sitemap, robots.txt, this file, and llms.txt. These are metadata and discovery aids; they do not guarantee indexing, ranking, inclusion in generated answers, or third-party endorsement.
