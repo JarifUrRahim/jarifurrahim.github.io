@@ -17,6 +17,8 @@ The visual model connects six stages:
 
 This is a design lens, not a universal cognitive model or a claim that all systems follow one fixed sequence. The page includes interactive prompts about orientation, clarity, and human agency; a working pattern of thinking, modeling, prototyping, and learning; and notes about inspecting evidence and reading project status.
 
+An exercise in perspective contrasts a transparent photographic cutout and a stylized portrait of the architect, each with an expandable note: neither image represents the whole person. The images are supplied by the architect and presented as visual context rather than proof of the work. A small scroll-linked effect moves the cutout as a whole in supporting browsers; there is no generated face or body animation, and it is static under reduced motion.
+
 ## Selected work
 
 ### AgentOS
@@ -33,7 +35,7 @@ Source: https://jarifurrahim.one/projects/fluent-learner
 
 ### Daily News Bagerhat
 
-A regional news portal project for Bagerhat, described in the public case study as including regional coverage, news categories, a breaking-news ticker, editorial team information, mobile-responsive design, and regional search optimization. The portfolio labels this a client project and links to a live project.
+A regional news portal project for Bagerhat, described in the public case study as including regional coverage, news categories, a breaking-news ticker, editorial team information, mobile-responsive design, and regional search optimization. The portfolio labels this a client project and links to the project record.
 
 Source: https://jarifurrahim.one/projects/dailynewsbagerhat
 

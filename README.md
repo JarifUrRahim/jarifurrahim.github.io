@@ -8,6 +8,8 @@ The page leads with an interactive, six-part model—question, signal, model, in
 
 The visual model uses Three.js when WebGL is available and falls back to a 2D canvas. Labeled controls provide an accessible alternative to dragging; reduced-motion preferences are respected. There is no autoplay audio, sign-in requirement, or analytics tracking script.
 
+The perspective exercise uses a transparent photographic cutout and a stylized portrait supplied by the architect, with native expandable notes that also work without JavaScript. Supported browsers add a small scroll-linked positioning effect to the cutout; opening the other portrait's note gently brings that image into focus. Both remain static under reduced motion, and the cutout remains static where scroll timelines are unavailable. Responsive image files are hosted at the site root; the original `favicon.ico` remains in use.
+
 ## Status and source links
 
 - **AgentOS:** public Python prototype / open-source repository: <https://github.com/JarifUrRahim/AgentOS>

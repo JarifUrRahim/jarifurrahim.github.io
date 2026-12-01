@@ -9,7 +9,7 @@
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://www.jarifurrahim.one/">
   <link rel="alternate" type="text/plain" href="https://www.jarifurrahim.one/llms.txt" title="LLM-readable site overview">
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <title>Architecture of cognitive engineering</title>
   <meta property="og:type" content="website">
@@ -179,6 +179,37 @@
     .lens-response { display: grid; grid-template-columns: .45fr 1fr; gap: 40px; align-items: baseline; margin-top: 24px; padding: 19px 0 0; border-top: 1px solid var(--line); }
     .lens-response .micro { color: #82918a; }
     .lens-response p { max-width: 700px; margin: 0; color: #43534d; font: 20px/1.45 var(--serif); }
+    .perspectives { background: #dfe7de; }
+    .perspectives .section-head { margin-bottom: 34px; }
+    .perspective-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; align-items: start; }
+    .perspective-card { background: #f3f3eb; border: 1px solid var(--line); }
+    .perspective-card summary { list-style: none; cursor: pointer; }
+    .perspective-card summary::-webkit-details-marker { display: none; }
+    .perspective-image { display: flex; justify-content: center; height: clamp(280px, 34vw, 430px); overflow: hidden; background: #141e1d; }
+    .perspective-image img { display: block; max-width: 100%; height: 100%; width: auto; object-fit: contain; }
+    .perspective-label { display: flex; gap: 16px; align-items: center; justify-content: space-between; padding: 18px 20px; }
+    .perspective-label strong { display: block; color: var(--ink); font: 400 23px/1.15 var(--serif); }
+    .perspective-label small { display: block; margin-top: 5px; color: #61716c; font: 10px/1.4 var(--mono); letter-spacing: .07em; text-transform: uppercase; }
+    .perspective-toggle { flex: none; color: #236b54; font: 11px/1.4 var(--mono); }
+    .perspective-toggle::after { content: ' +'; }
+    .perspective-card[open] .perspective-toggle::after { content: ' −'; }
+    .perspective-card[open] { border-color: #4b9178; }
+    .perspective-note { margin: 0 20px 20px; padding-top: 14px; border-top: 1px solid var(--line); color: #43534d; font-size: 13px; line-height: 1.65; }
+    .perspective-card:first-child .perspective-image { background: radial-gradient(ellipse at 50% 72%, #29493f, #141e1d 72%); }
+    @media (prefers-reduced-motion: no-preference) {
+      .perspective-card { transition: border-color .2s ease, box-shadow .2s ease; }
+      .perspective-card[open] { box-shadow: 0 10px 24px rgba(20, 32, 30, .08); }
+      .perspective-card:nth-child(2) .perspective-image img { transform: scale(.96); transition: transform .3s var(--ease); }
+      .perspective-card:nth-child(2)[open] .perspective-image img { transform: scale(1); }
+      @supports (view-timeline-name: --portrait-view) and (animation-timeline: --portrait-view) {
+        .perspective-card:first-child { view-timeline-name: --portrait-view; view-timeline-axis: block; }
+        .perspective-card:first-child .perspective-image img { animation: portrait-arrival 1s linear both; animation-timeline: --portrait-view; animation-range: entry 0% cover 45%; }
+        @keyframes portrait-arrival {
+          from { transform: translateY(6px) scale(.94); }
+          to { transform: translateY(0) scale(.98); }
+        }
+      }
+    }
     .journey { background: var(--dark); color: #e8ece4; overflow: hidden; position: relative; }
     .journey::after { content: ""; position: absolute; width: 60vw; height: 60vw; right: -28vw; top: -5vw; border: 1px solid rgba(178,228,211,.12); border-radius: 50%; box-shadow: 0 0 0 70px rgba(178,228,211,.025), 0 0 0 145px rgba(178,228,211,.02); pointer-events: none; }
     .journey .page { position: relative; z-index: 1; }
@@ -233,8 +264,8 @@
     .footer-links a { color: rgba(232,236,228,.6); font-size: 10px; text-decoration: none; }
     .footer-links a:hover { color: var(--mint); }
     .scroll-progress { position: fixed; top: 0; left: 0; z-index: 50; height: 2px; width: 0; background: var(--mint-strong); box-shadow: 0 0 10px rgba(128,208,181,.35); }
-    .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
-    .reveal.is-visible { opacity: 1; transform: none; }
+    html.has-reveal .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
+    html.has-reveal .reveal.is-visible { opacity: 1; transform: none; }
     .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
     :focus-visible { outline: 2px solid #23795e; outline-offset: 4px; }
     .topbar :focus-visible, .journey :focus-visible, .closing :focus-visible, .site-footer :focus-visible { outline-color: var(--mint); }
@@ -280,6 +311,8 @@
       .lens .select-note { margin-top: 12px; }
       .lens-response { grid-template-columns: 1fr; gap: 8px; }
       .lens-response p { font-size: 18px; }
+      .perspective-grid { grid-template-columns: 1fr; }
+      .perspective-image { height: 320px; }
       .route { grid-template-columns: 1fr 1fr; }
       .route-step { min-height: 170px; padding: 18px 12px 18px 0; border-bottom: 1px solid var(--line-dark); }
       .route-step:nth-child(n+2) { padding-left: 12px; }
@@ -311,7 +344,7 @@
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
-      .reveal { opacity: 1; transform: none; }
+      html.has-reveal .reveal { opacity: 1; transform: none; }
     }
   </style>
 </head>
@@ -345,7 +378,7 @@
             <a class="button button-primary" href="#orientation">Begin with a question <span class="arrow" aria-hidden="true">↓</span></a>
             <a class="button button-quiet" href="#experience-model">Explore the model <span class="arrow" aria-hidden="true">↗</span></a>
           </div>
-          <div class="hero-footnote"><span class="pulse" aria-hidden="true"></span> No account. No tracking. Your curiosity sets the route.</div>
+          <div class="hero-footnote"><span class="pulse" aria-hidden="true"></span> No account. No analytics script. Your curiosity sets the route.</div>
         </div>
 
         <div class="model-wrap" id="experience-model">
@@ -407,6 +440,34 @@
         <div class="lens-response reveal" aria-live="polite" aria-atomic="true">
           <span class="micro">Your selected lens</span>
           <p id="lensResponse">Start by naming the person's goal in their own terms. The technology comes second.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section perspectives" id="perspectives" aria-labelledby="perspectives-title">
+      <div class="page">
+        <div class="section-head reveal">
+          <p class="section-label">An exercise / Perspective</p>
+          <div>
+            <h2 id="perspectives-title">An image is not the whole person.</h2>
+            <p class="section-intro">Two images, two ways of framing the architect. Open each note and notice what the frame reveals—and what it leaves out.</p>
+          </div>
+        </div>
+        <div class="perspective-grid">
+          <details class="perspective-card" open>
+            <summary>
+              <span class="perspective-image"><img src="/architect-cutout.png" srcset="/architect-cutout-480.png 480w, /architect-cutout-640.png 640w, /architect-cutout-960.png 960w, /architect-cutout.png 1191w" sizes="(max-width: 700px) 210px, 270px" width="1191" height="1939" loading="lazy" decoding="async" alt="Photographic cutout of G. K. M. Jarif Ur Rahim wearing a dark suit and cap."></span>
+              <span class="perspective-label"><span><strong>A photographic cutout</strong><small>01 / An observed moment</small></span><span class="perspective-toggle">Note</span></span>
+            </summary>
+            <p class="perspective-note">A photograph captures a moment and a point of view—not the full context around a person.</p>
+          </details>
+          <details class="perspective-card">
+            <summary>
+              <span class="perspective-image"><img src="/architect-stylized-portrait.jpg" srcset="/architect-stylized-portrait-480.jpg 480w, /architect-stylized-portrait.jpg 960w" sizes="(max-width: 700px) 90vw, 44vw" width="960" height="960" loading="lazy" decoding="async" alt="Stylized portrait of G. K. M. Jarif Ur Rahim in sunglasses against a purple-blue network and star-field background."></span>
+              <span class="perspective-label"><span><strong>A representation</strong><small>02 / A stylized image</small></span><span class="perspective-toggle">Note</span></span>
+            </summary>
+            <p class="perspective-note">A stylized image offers another interpretation. It can suggest a story, but it is not evidence of the whole story.</p>
+          </details>
         </div>
       </div>
     </section>
@@ -599,10 +660,13 @@
     window.addEventListener('resize', setScrollProgress);
     setScrollProgress();
 
-    const revealObserver = new IntersectionObserver(entries => entries.forEach(entry => {
-      if (entry.isIntersecting) { entry.target.classList.add('is-visible'); revealObserver.unobserve(entry.target); }
-    }), { threshold: .12 });
-    document.querySelectorAll('.reveal').forEach(element => revealObserver.observe(element));
+    if ('IntersectionObserver' in window) {
+      const revealObserver = new IntersectionObserver(entries => entries.forEach(entry => {
+        if (entry.isIntersecting) { entry.target.classList.add('is-visible'); revealObserver.unobserve(entry.target); }
+      }), { threshold: .12 });
+      document.documentElement.classList.add('has-reveal');
+      document.querySelectorAll('.reveal').forEach(element => revealObserver.observe(element));
+    }
 
     const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const canvas = document.getElementById('systemCanvas');

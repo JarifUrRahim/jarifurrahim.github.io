@@ -6,6 +6,8 @@ Canonical page: https://www.jarifurrahim.one/
 
 This is a single-page portfolio experience. It foregrounds the visitor's journey through a cognitive-systems model rather than a long biography. Its interactive model includes six stages: question, signal, model, interface, feedback, and impact. The stages are a design lens, not a claim that every system follows one universal formula.
 
+The page also contrasts a photograph and a stylized portrait of the architect as an exercise in perspective: an image reveals a frame, not the whole person. Each image has an expandable note.
+
 ## Selected work and status
 
 - AgentOS — a traceable Python prototype for safety-aware agent orchestration; its public repository describes approvals, audit trails, workspace snapshots, and integration boundaries. Status: prototype / open source. https://github.com/JarifUrRahim/AgentOS
