@@ -162,9 +162,13 @@ class IdentityRegression(unittest.TestCase):
         self.assertNotIn('https://cdn.jsdelivr.net', content)
         self.assertTrue((ROOT / 'assets/three-LICENSE.txt').is_file())
         self.assertIn('const replacement = canvas.cloneNode(false)', content)
-        self.assertIn("if (typeof window.ResizeObserver === 'function') new ResizeObserver(resize).observe(canvas)", content)
+        self.assertIn('const observer = new ResizeObserver(resize)', content)
+        self.assertIn('cleanup.push(() => observer.disconnect())', content)
         self.assertNotIn("if (typeof window.ResizeObserver === 'function') observeResize(resize)", content)
-        self.assertEqual(content.count('let fallbackLastTime ='), 1)
+        self.assertEqual(content.count('function createRenderScheduler('), 1)
+        self.assertIn("listen(document, 'visibilitychange', visibilityChanged", content)
+        self.assertIn('function cancel()', content)
+        self.assertIn("'webglcontextlost'", content)
 
     def test_16_social_metadata_and_image_sizes(self):
         for page, host, path in self.pages:

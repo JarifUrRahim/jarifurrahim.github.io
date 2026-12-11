@@ -10,6 +10,14 @@ The visual model uses Three.js when WebGL is available and falls back to a 2D ca
 
 Visitors can pause/resume ambient motion, reset the initial view and Question selection, or rotate with four named native buttons. Dragging and six-stage exploration remain available while paused. Reduced motion starts paused and never automatically resumes after a preference change. The new controls have 44×44px minimum targets and keyboard focus; no-JavaScript visitors keep the core experience and static source records.
 
+### The living field
+
+The local experiment lets visitors change signal noise, reconnect human feedback, revisit the six stages and choose Quiet or Explore. Its bundled rules show a reversible next step, a clarification loop or an unresolved route. These are authored illustrative outcomes, not AI predictions or assessments of a visitor. The existing model remains the only WebGL scene. Focus view expands it within the page; Escape leaves that view without locking scrolling.
+
+State is held in browser memory. A downloadable SVG contains the current six-stage trace and bounded settings. A replay URL fragment contains only scene number, noise, feedback, mode and stage, not personal data or visit history. No API, database, analytics, account, upload, browser AI model or autoplay sound is added. Quiet and reduced motion suppress decorative flow while keeping direct controls available. The static example is readable without JavaScript.
+
+`assets/field-lab.js` and `assets/field-lab.css` own the experiment and scoped styling. `tools/check_living_field.cjs` exercises desktop, mobile, reduced-motion, forced 2D and no-JavaScript paths, including SVG download, replay and reset. Run it against a local static server with `PLAYWRIGHT_PATH` pointing to an installed Playwright package and `CHROMIUM_PATH` to Chromium. CI installs its own test runtime; these dependencies are not shipped to visitors.
+
 The perspective exercise uses a transparent photographic cutout and a stylized portrait supplied by the architect, with native expandable notes that also work without JavaScript. Supported browsers add a small scroll-linked positioning effect to the cutout; opening the other portrait's note gently brings that image into focus. Both remain static under reduced motion, and the cutout remains static where scroll timelines are unavailable. Responsive image files are hosted at the site root; the original `favicon.ico` remains in use.
 
 ## Status and source links
