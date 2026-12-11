@@ -111,7 +111,10 @@
       "@type": "Organization",
       "@id": "https://jarifurrahim.one/#organization",
       "name": "Rashik - The Awakening",
-      "url": "https://www.rashik.org/",
+      "url": "https://app.agihouse.org/companies/rashik-the-awakening",
+      "sameAs": [
+        "https://app.agihouse.org/companies/rashik-the-awakening"
+      ],
       "founder": {
         "@id": "https://jarifurrahim.one/#person"
       },

@@ -14,10 +14,12 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install validator dependency
-        run: python -m pip install beautifulsoup4
+        run: python -m pip install beautifulsoup4 Pillow
       - name: Rebuild static identity documents
         run: python tools/build_identity.py --www
       - name: Validate identity, schema and every wallet source
         run: python tools/validate_identity.py
+      - name: Validate rebuilt field-test JavaScript syntax
+        run: python tools/check_experience_syntax.py
       - name: Require committed output to match source
         run: git diff --exit-code

@@ -5,27 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#111716">
   <meta name="color-scheme" content="light">
-  <meta name="description" content="An interactive field test in how purpose, cognition, learning, and digital systems can be shaped into experiences people can understand and influence.">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://www.jarifurrahim.one/">
   <link rel="alternate" type="text/plain" href="https://www.jarifurrahim.one/llms.txt" title="LLM-readable site overview">
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
   <title>Architecture of cognitive engineering</title>
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Architecture of cognitive engineering">
-  <meta property="og:title" content="Architecture of cognitive engineering">
-  <meta property="og:description" content="A field test in how people, ideas, and interfaces connect.">
-  <meta property="og:url" content="https://www.jarifurrahim.one/">
-  <meta property="og:image" content="https://www.jarifurrahim.one/social-card.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Architecture of cognitive engineering — an interactive field test in how people, ideas, and interfaces connect.">
   <meta property="og:locale" content="en_US">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Architecture of cognitive engineering">
-  <meta name="twitter:description" content="A field test in how people, ideas, and interfaces connect.">
-  <meta name="twitter:image" content="https://www.jarifurrahim.one/social-card.png">
-  <meta name="twitter:image:alt" content="Architecture of cognitive engineering — an interactive field test in how people, ideas, and interfaces connect.">
 
   <script type="application/ld+json">
 {
@@ -142,7 +127,10 @@
       "@type": "Organization",
       "@id": "https://jarifurrahim.one/#organization",
       "name": "Rashik - The Awakening",
-      "url": "https://www.rashik.org/",
+      "url": "https://app.agihouse.org/companies/rashik-the-awakening",
+      "sameAs": [
+        "https://app.agihouse.org/companies/rashik-the-awakening"
+      ],
       "founder": {
         "@id": "https://jarifurrahim.one/#person"
       },
@@ -238,6 +226,16 @@
     .model-insight strong { display: block; color: #e9f0e9; font: 12px/1.4 var(--sans); }
     .model-insight p { margin: 2px 0 0; color: rgba(232,236,228,.59); font-size: 10px; line-height: 1.45; }
     .model-caption { display: flex; justify-content: space-between; gap: 15px; margin-top: 12px; color: rgba(232,236,228,.38); font: 9px/1.4 var(--mono); letter-spacing: .05em; text-transform: uppercase; }
+    .model-view-controls { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; margin-top: 12px; }
+    .model-view-controls[hidden] { display: none; }
+    .model-actions, .model-rotation { display: flex; gap: 6px; }
+    .model-view-button { min-width: 44px; min-height: 44px; padding: 10px 12px; border: 1px solid rgba(178,228,211,.38); border-radius: 2px; background: #111716; color: #d9e9e0; font: 10px/1.3 var(--mono); cursor: pointer; }
+    .model-view-button:hover:not(:disabled) { border-color: var(--mint); background: #20332c; }
+    .model-view-button:focus-visible { outline: 2px solid var(--mint); outline-offset: 3px; }
+    .model-view-button:disabled { opacity: .45; cursor: wait; }
+    #modelMotion { min-width: 124px; }
+    .model-rotation .model-view-button { padding: 8px; font-size: 18px; }
+    #modelInstructions { color: #b9cbc2; text-transform: none; letter-spacing: 0; font-size: 11px; line-height: 1.5; }
     .section { padding: 120px 0; }
     .section-head { display: grid; grid-template-columns: .45fr 1fr; gap: 40px; align-items: start; margin-bottom: 54px; }
     .section-label { color: #61716c; padding-top: 12px; }
@@ -424,9 +422,26 @@
       *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
       html.has-reveal .reveal { opacity: 1; transform: none; }
     }
-
-.identity-strip{padding:36px 0;background:#1b2825;color:#edf1eb;border-top:1px solid #44584f}.identity-strip h2{font:400 clamp(26px,4vw,38px)/1.2 var(--serif);margin:12px 0}.identity-strip .eyebrow{color:#e6c690}.identity-strip p{max-width:65rem;color:#d2ded7}.identity-reference-links{display:flex;flex-wrap:wrap;gap:10px 22px;margin:18px 0}.identity-reference-links a{color:#b2e4d3;padding:6px 0;font-size:14px}.identity-reference-links a:focus-visible{outline:3px solid #e6c690;outline-offset:5px}.identity-strip .identity-boundary{font-size:13px;color:#bdccc5}.site-footer,.site-footer p{color:#bdccc5}
+.identity-strip{padding:16px 0;background:#1b2825;color:#edf1eb;border-top:1px solid #44584f}.identity-compact{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}.identity-strip h2{font:600 13px/1.4 var(--sans);margin:0 0 4px;color:#e6c690}.identity-strip p{font-size:13px;margin:0;color:#d2ded7}.identity-strip a{color:#b2e4d3}.identity-reference-links{display:flex;flex-wrap:wrap;gap:8px 20px}.identity-reference-links a{padding:6px 0;font-size:13px}.identity-strip a:focus-visible{outline:3px solid #e6c690;outline-offset:5px}.site-footer,.site-footer p{color:#bdccc5}
 </style>
+<meta name="description" content="Move ideas, explore the interactive model and test how purpose, cognition and digital systems connect. An independent field test by G.K.M. Jarif Ur Rahim.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cognitive Engineering — Interactive Field Test">
+<meta property="og:description" content="Move ideas, explore the interactive model and test how purpose, cognition and digital systems connect. An independent field test by G.K.M. Jarif Ur Rahim.">
+<meta property="og:url" content="https://www.jarifurrahim.one/">
+<meta property="og:site_name" content="Cognitive Engineering Field Test">
+<meta property="og:image" content="https://www.jarifurrahim.one/assets/experience-og-20261211-c54a678640.jpg">
+<meta property="og:image:secure_url" content="https://www.jarifurrahim.one/assets/experience-og-20261211-c54a678640.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cognitive Engineering — an interactive field test. Move ideas and explore the system.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cognitive Engineering — Interactive Field Test">
+<meta name="twitter:description" content="Move ideas, explore the interactive model and test how purpose, cognition and digital systems connect. An independent field test by G.K.M. Jarif Ur Rahim.">
+<meta name="twitter:url" content="https://www.jarifurrahim.one/">
+<meta name="twitter:image" content="https://www.jarifurrahim.one/assets/experience-x-20261211-27f7ee43ac.jpg">
+<meta name="twitter:image:alt" content="Cognitive Engineering — an interactive field test. Move ideas and explore the system.">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to the experience</a>
@@ -466,7 +481,7 @@
             <div class="model-topline"><span>Interactive model / 01</span><span class="status"><i aria-hidden="true"></i><span id="modelStatus">Loading visual model</span></span></div>
             <span class="model-edge top-left">Inputs · attention · context</span>
             <span class="model-edge top-right">Human / system loop</span>
-            <canvas id="systemCanvas" aria-label="Interactive abstract model of six connected stages: question, signal, model, interface, feedback, and impact. Drag to rotate; use the labeled buttons to explore each stage."></canvas>
+            <canvas id="systemCanvas" aria-label="Interactive abstract model of six connected stages: question, signal, model, interface, feedback, and impact. Drag or use the rotation buttons to move the model; use the stage buttons to explore." aria-describedby="modelInstructions"></canvas>
             <div class="model-center-label" aria-hidden="true"><span>Human ↔ system</span>meaning, translated</div>
             <span class="model-edge bottom-left">Purpose before performance</span>
             <span class="model-edge bottom-right">Selection changes the view</span>
@@ -483,12 +498,25 @@
               <button class="node-button" type="button" data-node="impact" aria-pressed="false">Impact</button>
             </div>
           </div>
-          <div class="model-caption"><span>Drag to rotate · Select a stage to inspect</span><span id="modelMode">3D / interactive</span></div>
+          <div class="model-view-controls" id="modelViewControls" role="group" aria-label="Model view controls" aria-describedby="modelInstructions" hidden>
+            <div class="model-actions">
+              <button class="model-view-button" id="modelMotion" type="button" aria-controls="systemCanvas">Pause motion</button>
+              <button class="model-view-button" id="modelReset" type="button" aria-controls="systemCanvas" disabled>Reset view</button>
+            </div>
+            <div class="model-rotation" role="group" aria-label="Rotate model">
+              <button class="model-view-button" type="button" data-rotate="left" aria-label="Rotate model left" aria-controls="systemCanvas" disabled><span aria-hidden="true">←</span></button>
+              <button class="model-view-button" type="button" data-rotate="right" aria-label="Rotate model right" aria-controls="systemCanvas" disabled><span aria-hidden="true">→</span></button>
+              <button class="model-view-button" type="button" data-rotate="up" aria-label="Rotate model up" aria-controls="systemCanvas" disabled><span aria-hidden="true">↑</span></button>
+              <button class="model-view-button" type="button" data-rotate="down" aria-label="Rotate model down" aria-controls="systemCanvas" disabled><span aria-hidden="true">↓</span></button>
+            </div>
+          </div>
+          <span class="sr-only" id="modelMotionStatus" role="status" aria-atomic="true"></span>
+          <div class="model-caption"><span id="modelInstructions">Drag or use arrow buttons to rotate. Select a stage to inspect.</span><span id="modelMode">3D / interactive</span></div>
         </div>
       </div>
     </section>
 
-    <section class="identity-strip" id="identity-reference" aria-labelledby="identity-reference-title"><div class="page"><p class="eyebrow">The author · Public identity record</p><h2 id="identity-reference-title">G. K. M. Jarif Ur Rahim</h2><p>Cognitive System Architect and Engineer · Founder of Rashik - The Awakening · Bangladesh.</p><p>This independent field test links the same public identity as the main portfolio. Follow the profiles and source records below.</p><nav class="identity-reference-links" aria-label="Public identity sources"><a href="https://id.jarifurrahim.one/" rel="me">Identity Hub</a><a href="https://www.google.com/search?kgmid=/g/11z1lszj5x" rel="me">Google Search identity reference</a><a href="https://profile.google.com/cp/Cg0vZy8xMXoxbHN6ajV4" rel="me">Google Profile</a><a href="https://www.wikidata.org/wiki/Q141902019" rel="me">Wikidata</a><a href="https://g.dev/cognitivearchitect" rel="me">Google Developer profile</a><a href="https://campus.buildclub.ai/profiles/019d4032-dc8e-7b58-be7a-706c9d78b008" rel="me">Build Club Campus profile</a><a href="https://www.youtube.com/@cognitiveSystem" rel="me">Cognitive System YouTube</a><a href="https://orcid.org/0009-0004-0763-322X" rel="me">ORCID</a><a href="/identity/">Full identity &amp; source directory</a><a href="/credentials/">All 37 wallet source records</a><a href="/identity.json">Identity JSON-LD</a></nav><p class="identity-boundary">Profiles and wallet records are source references, not automatic certification, employment, awards or endorsement. Google controls its own identity displays.</p></div></section>
+    <section class="identity-strip" id="identity-reference" aria-labelledby="identity-reference-title"><div class="page identity-compact"><div><h2 id="identity-reference-title">Author &amp; source record</h2><p>G. K. M. Jarif Ur Rahim · Founder of <a href="https://app.agihouse.org/companies/rashik-the-awakening">Rashik - The Awakening</a>.</p></div><nav class="identity-reference-links" aria-label="Public identity sources"><a href="/identity/">Identity &amp; sources</a><a href="/credentials/">37 wallet records</a><a href="/identity.json">Identity JSON-LD</a></nav></div></section>
 
     <section class="section orientation" id="orientation" aria-labelledby="orientation-title">
       <div class="page">
@@ -745,7 +773,7 @@
     window.addEventListener('resize', setScrollProgress);
     setScrollProgress();
 
-    if ('IntersectionObserver' in window) {
+    if (typeof window.IntersectionObserver === 'function') {
       const revealObserver = new IntersectionObserver(entries => entries.forEach(entry => {
         if (entry.isIntersecting) { entry.target.classList.add('is-visible'); revealObserver.unobserve(entry.target); }
       }), { threshold: .12 });
@@ -753,16 +781,54 @@
       document.querySelectorAll('.reveal').forEach(element => revealObserver.observe(element));
     }
 
-    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let motionPaused = reducedMotionQuery.matches;
     let canvas = document.getElementById('systemCanvas');
     const modelStatus = document.getElementById('modelStatus');
     const modelMode = document.getElementById('modelMode');
+    const motionButton = document.getElementById('modelMotion');
+    const resetButton = document.getElementById('modelReset');
+    const rotationButtons = [...document.querySelectorAll('[data-rotate]')];
+    let viewControls = null;
+    function updateMotionControl() {
+      motionButton.textContent = motionPaused ? 'Resume motion' : 'Pause motion';
+      document.getElementById('modelMotionStatus').textContent = motionPaused ? 'Motion paused. Rotation and stage controls remain available.' : 'Ambient motion running.';
+      if (viewControls) modelStatus.textContent = motionPaused ? 'Motion paused' : viewControls.status;
+    }
+    function setMotionPaused(paused) {
+      motionPaused = paused;
+      if (viewControls) viewControls.stopMotion();
+      updateMotionControl();
+    }
+    function installViewControls(controls) {
+      viewControls = controls;
+      resetButton.disabled = false;
+      rotationButtons.forEach(button => { button.disabled = false; });
+      updateMotionControl();
+    }
+    motionButton.addEventListener('click', () => setMotionPaused(!motionPaused));
+    resetButton.addEventListener('click', () => {
+      if (!viewControls) return;
+      viewControls.reset();
+      selectNode('question');
+      document.getElementById('modelMotionStatus').textContent = `View reset to Question. ${motionPaused ? 'Motion remains paused.' : 'Ambient motion running.'}`;
+    });
+    const rotationSteps = { left: [0, -.24], right: [0, .24], up: [-.24, 0], down: [.24, 0] };
+    rotationButtons.forEach(button => button.addEventListener('click', () => {
+      if (viewControls) viewControls.rotate(...rotationSteps[button.dataset.rotate]);
+    }));
+    // A new reduced-motion preference stops motion; only the visitor resumes it.
+    const onReducedMotionChange = event => { if (event.matches) setMotionPaused(true); };
+    if (reducedMotionQuery.addEventListener) reducedMotionQuery.addEventListener('change', onReducedMotionChange);
+    else if (reducedMotionQuery.addListener) reducedMotionQuery.addListener(onReducedMotionChange);
+    updateMotionControl();
+    document.getElementById('modelViewControls').hidden = false;
     let modelVisible = true;
-    if ('IntersectionObserver' in window) {
+    if (typeof window.IntersectionObserver === 'function') {
       const modelObserver = new IntersectionObserver(entries => { modelVisible = entries[0].isIntersecting; }, { threshold: 0.05 });
       modelObserver.observe(document.querySelector('.model-window'));
     }
-    const observeResize = resize => { if ('ResizeObserver' in window) new ResizeObserver(resize).observe(canvas); else window.addEventListener('resize', resize); };
+    const observeResize = resize => { if (typeof window.ResizeObserver === 'function') new ResizeObserver(resize).observe(canvas); else window.addEventListener('resize', resize); };
 
     async function startThree() {
       const THREE = await import('/assets/three.module-0.170.0.js');
@@ -847,24 +913,44 @@
           node.halo.material.opacity = on ? .2 : .07;
         });
       };
-      let dragging = false, lastX = 0, lastY = 0, velocityX = 0, velocityY = 0;
-      canvas.addEventListener('pointerdown', event => { dragging = true; lastX = event.clientX; lastY = event.clientY; canvas.setPointerCapture(event.pointerId); });
+      window.set3DNode(selectedNode);
+      let dragging = false, pointerId = null, lastX = 0, lastY = 0, velocityX = 0, velocityY = 0;
+      const stopMotion = () => { velocityX = 0; velocityY = 0; };
+      const endDrag = () => {
+        dragging = false;
+        if (pointerId !== null && canvas.hasPointerCapture(pointerId)) canvas.releasePointerCapture(pointerId);
+        pointerId = null;
+      };
+      canvas.addEventListener('pointerdown', event => { if (dragging || event.button !== 0) return; dragging = true; pointerId = event.pointerId; stopMotion(); lastX = event.clientX; lastY = event.clientY; canvas.setPointerCapture(event.pointerId); });
       canvas.addEventListener('pointermove', event => {
-        if (!dragging) return;
+        if (!dragging || event.pointerId !== pointerId) return;
         const dx = event.clientX - lastX, dy = event.clientY - lastY;
         group.rotation.y += dx * .006;
         group.rotation.x += dy * .006;
-        velocityX = dy * .0007; velocityY = dx * .0007;
+        velocityX = motionPaused ? 0 : dy * .0007; velocityY = motionPaused ? 0 : dx * .0007;
         lastX = event.clientX; lastY = event.clientY;
       });
-      canvas.addEventListener('pointerup', () => { dragging = false; });
-      canvas.addEventListener('pointercancel', () => { dragging = false; });
-      let lastTime = 0;
+      canvas.addEventListener('pointerup', event => { if (event.pointerId === pointerId) endDrag(); });
+      canvas.addEventListener('pointercancel', event => { if (event.pointerId === pointerId) { stopMotion(); endDrag(); } });
+      canvas.addEventListener('lostpointercapture', () => { dragging = false; pointerId = null; });
+      let lastTime = null;
+      installViewControls({
+        status: 'Live / interactive',
+        stopMotion,
+        rotate: (x, y) => { stopMotion(); group.rotation.x += x; group.rotation.y += y; },
+        reset: () => {
+          endDrag(); stopMotion(); lastTime = null;
+          group.rotation.set(.22, -.3, -.04);
+          ringA.rotation.set(1.07, 0, 0);
+          camera.position.set(0, 0, 8.6); camera.rotation.set(0, 0, 0); camera.zoom = 1;
+          camera.updateProjectionMatrix();
+        }
+      });
       const render = time => {
         requestAnimationFrame(render);
+        const dt = lastTime === null ? 0 : Math.min((time - lastTime) / 1000, .05); lastTime = time;
         if (!modelVisible) return;
-        const dt = Math.min((time - lastTime) / 1000 || 0, .05); lastTime = time;
-        if (!prefersReduced && !dragging) {
+        if (!motionPaused && !dragging) {
           group.rotation.y += .055 * dt + velocityY;
           group.rotation.x += velocityX;
           velocityX *= .94; velocityY *= .94;
@@ -872,32 +958,45 @@
         }
         renderer.render(scene, camera);
       };
-      modelStatus.textContent = prefersReduced ? 'Reduced motion' : 'Live / interactive';
       modelMode.textContent = 'Three.js / reduced-motion ready';
       requestAnimationFrame(render);
     }
 
     function startFallback() {
       const replacement = canvas.cloneNode(false); canvas.replaceWith(replacement); canvas = replacement;
+      window.set3DNode = null;
       const ctx = canvas.getContext('2d');
       if (!ctx) { modelStatus.textContent = 'Interactive labels available'; modelMode.textContent = '2D fallback unavailable'; return; }
-      modelStatus.textContent = prefersReduced ? 'Reduced motion' : '2D / interactive';
       modelMode.textContent = '2D fallback / accessible controls';
-      let rotation = -.3, dragging = false, lastX = 0, lastY = 0, wobble = 0;
+      let rotation = -.3, dragging = false, pointerId = null, lastX = 0, lastY = 0, wobble = 0;
       const points = [{x:0,y:-1.45},{x:1.25,y:-.72},{x:1.25,y:.72},{x:0,y:1.45},{x:-1.25,y:.72},{x:-1.25,y:-.72}];
       const resize = () => { const rect = canvas.getBoundingClientRect(), dpr = Math.min(devicePixelRatio || 1, 1.7); canvas.width = rect.width*dpr; canvas.height = rect.height*dpr; ctx.setTransform(dpr,0,0,dpr,0,0); };
       observeResize(resize); resize();
-      canvas.addEventListener('pointerdown', event => { dragging=true; lastX=event.clientX;lastY=event.clientY;canvas.setPointerCapture(event.pointerId); });
-      canvas.addEventListener('pointermove', event => { if(!dragging)return; rotation += (event.clientX-lastX)*.006; wobble += (event.clientY-lastY)*.003; lastX=event.clientX;lastY=event.clientY; });
-      canvas.addEventListener('pointerup',()=>dragging=false); canvas.addEventListener('pointercancel',()=>dragging=false);
-      let fallbackLastTime = 0;
+      const endDrag = () => {
+        dragging = false;
+        if (pointerId !== null && canvas.hasPointerCapture(pointerId)) canvas.releasePointerCapture(pointerId);
+        pointerId = null;
+      };
+      canvas.addEventListener('pointerdown', event => { if (dragging || event.button !== 0) return; dragging=true; pointerId=event.pointerId; lastX=event.clientX;lastY=event.clientY;canvas.setPointerCapture(event.pointerId); });
+      canvas.addEventListener('pointermove', event => { if(!dragging || event.pointerId !== pointerId)return; rotation += (event.clientX-lastX)*.006; wobble += (event.clientY-lastY)*.003; lastX=event.clientX;lastY=event.clientY; });
+      canvas.addEventListener('pointerup', event => { if (event.pointerId === pointerId) endDrag(); });
+      canvas.addEventListener('pointercancel', event => { if (event.pointerId === pointerId) endDrag(); });
+      canvas.addEventListener('lostpointercapture', () => { dragging = false; pointerId = null; });
+      let fallbackLastTime = null;
+      installViewControls({
+        status: '2D / interactive',
+        stopMotion: () => {},
+        rotate: (x, y) => { rotation += y; wobble += x; },
+        reset: () => { endDrag(); rotation = -.3; wobble = 0; fallbackLastTime = null; }
+      });
       const draw = time => {
-        requestAnimationFrame(draw); if(!modelVisible)return;
+        requestAnimationFrame(draw);
+        const dt = fallbackLastTime === null ? 0 : Math.min((time-fallbackLastTime)/1000,.05); fallbackLastTime=time;
+        if(!modelVisible)return;
         const rect=canvas.getBoundingClientRect(),w=rect.width,h=rect.height,cx=w*.5,cy=h*.47,scale=Math.min(w,h)*.235;
         ctx.clearRect(0,0,w,h);
         const glow=ctx.createRadialGradient(cx,cy,1,cx,cy,scale*2.7); glow.addColorStop(0,'rgba(130,190,169,.16)');glow.addColorStop(1,'rgba(17,23,22,0)');ctx.fillStyle=glow;ctx.fillRect(0,0,w,h);
-        const dt = Math.min((time-fallbackLastTime)/1000 || 0,.05); fallbackLastTime=time;
-        if(!prefersReduced&&!dragging) rotation += .055*dt;
+        if(!motionPaused&&!dragging) rotation += .055*dt;
         ctx.save();ctx.translate(cx,cy);
         ctx.strokeStyle='rgba(168,200,229,.23)';ctx.lineWidth=1;ctx.beginPath();ctx.ellipse(0,0,scale*1.48,scale*.62,rotation,0,Math.PI*2);ctx.stroke();
         ctx.strokeStyle='rgba(178,228,211,.2)';ctx.beginPath();ctx.ellipse(0,0,scale*.7,scale*1.44,rotation+.9,0,Math.PI*2);ctx.stroke();

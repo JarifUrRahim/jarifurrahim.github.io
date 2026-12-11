@@ -36,7 +36,7 @@ Project summaries here are concise signposts. Follow each linked source for its 
 - Wallet JSON snapshot: https://www.jarifurrahim.one/credential-wallet.json
 - Contact: rashik@jarifurrahim.one; WhatsApp https://wa.me/8801973843752
 - Working title: Cognitive System Architect and Engineer — owner-described professional positioning.
-- Organization: Rashik - The Awakening — https://www.rashik.org/
+- Organization: Rashik - The Awakening — https://app.agihouse.org/companies/rashik-the-awakening — public company profile
 - Philosophy: Reconnecting Intelligence With The Soul
 - Updated: 2026-12-11
 This static site does not need the main Manus portfolio, its database or login to render identity facts. It is not a full portfolio mirror and does not guarantee indexing, rankings, AI citations or preservation of the main site's URLs during outages.
@@ -74,7 +74,7 @@ The owner reports being onboarded as City Lead for Build Club Khulna. This is co
 The published schedule is retained as a dated source record. It is not proof that the event occurred or that attendance was completed.
 
 ## Related organization and action references
-- Rashik - The Awakening: https://www.rashik.org/ — organization, not a Person sameAs alias
+- Rashik - The Awakening: https://app.agihouse.org/companies/rashik-the-awakening — public company profile; organization reference, not a Person sameAs alias
 - baZar.rashik: https://bazar.rashik.org/ — related project, not a Person sameAs alias
 - Google Business reference: https://www.google.com/search?kgmid=/g/11p329z6ck — business/service reference; Google controls presentation
 - Google review action: https://g.page/r/CUuiNcpHuEUoEBM/ — review action only; excluded from Person sameAs

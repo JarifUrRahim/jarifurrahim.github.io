@@ -9,6 +9,7 @@ import unittest
 from urllib.parse import urlsplit
 import xml.etree.ElementTree as ET
 from bs4 import BeautifulSoup
+from PIL import Image
 import build_identity as build
 
 ROOT = build.ROOT
@@ -161,8 +162,9 @@ class IdentityRegression(unittest.TestCase):
         self.assertNotIn('https://cdn.jsdelivr.net', content)
         self.assertTrue((ROOT / 'assets/three-LICENSE.txt').is_file())
         self.assertIn('const replacement = canvas.cloneNode(false)', content)
-        self.assertIn("if ('ResizeObserver' in window)", content)
-        self.assertIn('fallbackLastTime', content)
+        self.assertIn("if (typeof window.ResizeObserver === 'function') new ResizeObserver(resize).observe(canvas)", content)
+        self.assertNotIn("if (typeof window.ResizeObserver === 'function') observeResize(resize)", content)
+        self.assertEqual(content.count('let fallbackLastTime ='), 1)
 
     def test_16_social_metadata_and_image_sizes(self):
         for page, host, path in self.pages:
@@ -182,6 +184,43 @@ class IdentityRegression(unittest.TestCase):
             self.assertNotIn('"offers"', content)
             page = directory / ('identity/index.html' if directory == ROOT else 'index.html')
             self.assertEqual(len(soup(page).select('form')), 0)
+
+    def test_18_current_organization_reference_is_separate(self):
+        for page, host, path in self.pages:
+            graph = graphs(page)[0]
+            orgs = [x for x in graph['@graph'] if x.get('@type') == 'Organization']
+            self.assertEqual(orgs[0]['@id'], DATA['organizationId'])
+            self.assertEqual(orgs[0]['url'], DATA['organizationUrl'])
+            self.assertIn(DATA['organizationUrl'], orgs[0]['sameAs'])
+            for p in people(page): self.assertNotIn(DATA['organizationUrl'], p['sameAs'])
+        for directory, host, paths in self.sites:
+            page = directory / ('identity/index.html' if directory == ROOT else 'index.html')
+            self.assertIn(DATA['organizationUrl'], {a.get('href') for a in soup(page).select('a[href]')})
+            for name in ['llms.txt', 'llms-full.txt']:
+                self.assertIn(DATA['organizationUrl'], (directory/name).read_text())
+
+    def test_19_unique_social_tags_and_exact_assets(self):
+        for page, host, path in self.pages:
+            s = soup(page)
+            directory = ROOT if host.startswith('https://www.') else ID_OUTPUT
+            for selector, dims in [('meta[property="og:image"]',(1200,630)), ('meta[name="twitter:image"]',(1200,600))]:
+                tags = s.select(selector); self.assertEqual(len(tags), 1)
+                src = tags[0]['content']; self.assertTrue(src.startswith(host+'/assets/'))
+                asset = directory/urlsplit(src).path.lstrip('/')
+                self.assertTrue(asset.is_file())
+                self.assertEqual(Image.open(asset).size, dims)
+                self.assertLess(asset.stat().st_size, 1024*1024)
+            self.assertEqual(s.select_one('meta[property="og:image:type"]')['content'], 'image/jpeg')
+            self.assertEqual(s.select_one('meta[name="twitter:card"]')['content'], 'summary_large_image')
+
+    def test_20_compact_experience_identity_and_controls(self):
+        s = soup(ROOT/'index.html')
+        strip = s.select_one('#identity-reference')
+        self.assertLess(len(strip.get_text()), 260)
+        self.assertEqual(strip.select_one('a[href="'+DATA['organizationUrl']+'"] ').get_text(), 'Rashik - The Awakening')
+        self.assertIn('experience-og-', s.select_one('meta[property="og:image"]')['content'])
+        for ident in ['orientation', 'journey', 'experience-model', 'systemCanvas']:
+            self.assertIsNotNone(s.find(id=ident))
 
 
 if __name__ == '__main__':

@@ -50,7 +50,7 @@ def person(host):
 
 
 def organization():
-    return {'@type': 'Organization', '@id': DATA['organizationId'], 'name': 'Rashik - The Awakening', 'url': 'https://www.rashik.org/', 'founder': {'@id': PERSON}, 'slogan': DATA['philosophy']}
+    return {'@type': 'Organization', '@id': DATA['organizationId'], 'name': 'Rashik - The Awakening', 'url': DATA['organizationUrl'], 'sameAs': [DATA['organizationUrl']], 'founder': {'@id': PERSON}, 'slogan': DATA['philosophy']}
 
 
 def profile_graph(host, path):
@@ -91,15 +91,30 @@ def footer(host):
     return f'''<footer><p>Owner-maintained public record · Updated {DATE} · Timezone: Asia/Dhaka.</p><nav class="technical" aria-label="Machine-readable resources"><a href="/identity.json">Identity JSON-LD</a><a href="/credential-wallet.json">Wallet source data</a><a href="/llms.txt">llms.txt</a><a href="/llms-full.txt">llms-full.txt</a><a href="/sitemap.xml">Sitemap</a></nav><p>The canonical Person identifier is <a href="https://jarifurrahim.one/#person">{ESC(PERSON)}</a>. That identifier is a reference, not a dependency on the main host.</p></footer>'''
 
 
+
+def social_metadata(src, host, path, title, description, kind=None):
+    kind = kind or ('identity' if host.startswith('https://id.') else 'experience' if path == '/' else 'main')
+    image = host + DATA['socialImages'][kind]['og']
+    twitter = host + DATA['socialImages'][kind]['x']
+    alt = {'main': 'G.K.M. Jarif Ur Rahim — Cognitive System Architect; Founder of Rashik - The Awakening; City Lead, Build Club Khulna. Original public portrait.', 'identity': 'Identity & Sources — G.K.M. Jarif Ur Rahim; connected public profiles and credential source records.', 'experience': 'Cognitive Engineering — an interactive field test. Move ideas and explore the system.'}[kind]
+    site = 'JarifUrRahim.One — Identity Hub' if host.startswith('https://id.') else 'Cognitive Engineering Field Test'
+    values = [('name','description',description),('property','og:type','website' if path == '/credentials/' or kind == 'experience' else 'profile'),('property','og:title',title),('property','og:description',description),('property','og:url',host+path),('property','og:site_name',site),('property','og:image',image),('property','og:image:secure_url',image),('property','og:image:type','image/jpeg'),('property','og:image:width','1200'),('property','og:image:height','630'),('property','og:image:alt',alt),('name','twitter:card','summary_large_image'),('name','twitter:title',title),('name','twitter:description',description),('name','twitter:url',host+path),('name','twitter:image',twitter),('name','twitter:image:alt',alt)]
+    for attribute,key,value in values:
+        pattern = r'\s*<meta\b(?=[^>]*\b(?:property|name)=["\']' + re.escape(key) + r'["\'])[^>]*>'
+        src = re.sub(pattern, '', src)
+    tags = '\n'.join(f'<meta {a}="{ESC(k)}" content="{ESC(v)}">' for a,k,v in values)
+    return src.replace('</head>', tags+'\n</head>', 1)
+
 def document(host, path, title, description, body, graph):
     url = host + path
-    return f'''<!doctype html>
+    src = f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{ESC(title)}</title><meta name="description" content="{ESC(description)}"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="{url}"><link rel="icon" href="/favicon.ico"><link rel="alternate" type="application/ld+json" href="/identity.json" title="Public identity graph"><meta property="og:type" content="profile"><meta property="og:title" content="{ESC(title)}"><meta property="og:description" content="{ESC(description)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{host + DATA['portrait']}"><meta property="og:image:width" content="640"><meta property="og:image:height" content="993"><meta property="og:image:alt" content="{ESC(DATA['name'])} — public portrait"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="{ESC(title)}"><meta name="twitter:description" content="{ESC(description)}"><meta name="twitter:image" content="{host + DATA['portrait']}"><meta name="twitter:image:alt" content="{ESC(DATA['name'])} — public portrait"><style>{STYLE}</style><script type="application/ld+json">{json_text(graph)}</script></head>
 <body><a class="skip" href="#main">Skip to the identity record</a><nav class="site-nav" aria-label="Site navigation"><a href="/">{'Identity Hub' if host.startswith('https://id.') else 'Cognitive Engineering field test'}</a><a href="{'/' if host.startswith('https://id.') else '/identity/'}">Identity &amp; sources</a><a href="/credentials/">Credential source records</a><a href="https://jarifurrahim.one/">Main portfolio</a></nav><main id="main">{body}</main>{footer(host)}</body></html>'''
+    return social_metadata(src, host, path, title, description)
 
 
 def profile_body():
-    return f'''<header class="identity-top"><div><p class="eyebrow">Public identity · Primary sources</p><h1>{ESC(DATA['name'])}</h1><p class="lead">{ESC(DATA['description'])}</p><p><strong>{ESC(DATA['workingTitle'])}</strong> · Human-centered AI, learning and digital systems.</p><p>Founder &amp; Lead Consultant of <a href="https://www.rashik.org/">Rashik - The Awakening</a> · Educator · Technologist · Career Strategist · Spiritual Consultant.</p><p class="eyebrow">{ESC(DATA['philosophy'])}</p><p>Public contact: <a href="mailto:{ESC(DATA['email'])}">{ESC(DATA['email'])}</a> · <a href="https://wa.me/8801973843752">WhatsApp</a>.</p></div><img class="portrait" src="{DATA['portrait']}" width="640" height="993" alt="{ESC(DATA['name'])} — public portrait"></header>
+    return f'''<header class="identity-top"><div><p class="eyebrow">Public identity · Primary sources</p><h1>{ESC(DATA['name'])}</h1><p class="lead">{ESC(DATA['description'])}</p><p><strong>{ESC(DATA['workingTitle'])}</strong> · Human-centered AI, learning and digital systems.</p><p>Founder &amp; Lead Consultant of <a href="{DATA['organizationUrl']}">Rashik - The Awakening</a> · Educator · Technologist · Career Strategist · Spiritual Consultant.</p><p class="eyebrow">{ESC(DATA['philosophy'])}</p><p>Public contact: <a href="mailto:{ESC(DATA['email'])}">{ESC(DATA['email'])}</a> · <a href="https://wa.me/8801973843752">WhatsApp</a>.</p></div><img class="portrait" src="{DATA['portrait']}" width="640" height="993" alt="{ESC(DATA['name'])} — public portrait"></header>
 <aside class="callout"><p>This independent static directory keeps identity references and dated source records readable without the main portfolio, its database, account login or JavaScript. It is not a replacement for the main portfolio, and it does not guarantee indexing, ranking or preservation of other website URLs during an outage.</p></aside>
 <section aria-labelledby="profiles-title"><h2 id="profiles-title">Identity links and public profiles</h2>{links()}</section>
 <section aria-labelledby="credentials-title"><h2 id="credentials-title">Credential wallet, with provenance</h2><p>The public wallet snapshot dated {WALLET['capturedAt']} contains <strong>37 source records</strong>, <strong>13 issuer labels</strong> and <strong>35 user-uploaded labels</strong>. Records with repeated titles and distinct URLs are retained without being counted as separate qualifications.</p><p><a href="/credentials/">Read all 37 source records with titles, issuer labels, dates and direct links</a> · <a href="{WALLET['sourceUrl']}">Open the original public wallet</a>.</p></section>
@@ -125,7 +140,7 @@ def llms_section(host):
 - Wallet JSON snapshot: {host}/credential-wallet.json
 - Contact: {DATA['email']}; WhatsApp https://wa.me/8801973843752
 - Working title: {DATA['workingTitle']} — owner-described professional positioning.
-- Organization: Rashik - The Awakening — https://www.rashik.org/
+- Organization: Rashik - The Awakening — {DATA['organizationUrl']} — public company profile
 - Philosophy: {DATA['philosophy']}
 - Updated: {DATE}
 This static site does not need the main Manus portfolio, its database or login to render identity facts. It is not a full portfolio mirror and does not guarantee indexing, rankings, AI citations or preservation of the main site's URLs during outages.
@@ -151,6 +166,9 @@ def common(output, host):
     if output != ROOT:
         shutil.copy2(ROOT / DATA['portrait'].lstrip('/'), output / DATA['portrait'].lstrip('/'))
         shutil.copy2(ROOT / 'favicon.ico', output / 'favicon.ico')
+        for kind in ['og', 'x']:
+            asset = DATA['socialImages']['identity'][kind].lstrip('/')
+            shutil.copy2(ROOT / asset, output / asset)
     paths = ['/', '/credentials/'] + (['/identity/'] if host.startswith('https://www.') else ['/bn/'])
     write(output / 'sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + '\n'.join(f'  <url><loc>{xml_escape(host + p)}</loc><lastmod>{DATE}</lastmod></url>' for p in paths) + '\n</urlset>')
     write(output / 'robots.txt', f'User-agent: *\nAllow: /\nDisallow: /tools/\nDisallow: /data/\nSitemap: {host}/sitemap.xml')
@@ -169,25 +187,21 @@ def update_www():
         if node.get('@type') == 'WebSite': node['about'] = {'@id': PERSON}
         if node.get('@type') == 'WebPage': node['dateModified'] = DATE
     src = re.sub(r'(<script type="application/ld\+json">).*?(</script>)', lambda m: m[1] + '\n' + json_text(graph) + '\n' + m[2], src, count=1, flags=re.S)
-    selected = [p for p in DATA['profiles'] if p['label'] in ['Identity Hub', 'Google Developer profile', 'Build Club Campus profile', 'Cognitive System YouTube', 'Wikidata', 'Google Search identity reference', 'Google Profile', 'ORCID']]
-    block = '<section class="identity-strip" id="identity-reference" aria-labelledby="identity-reference-title"><div class="page"><p class="eyebrow">The author · Public identity record</p><h2 id="identity-reference-title">' + ESC(DATA['name']) + '</h2><p>Cognitive System Architect and Engineer · Founder of Rashik - The Awakening · Bangladesh.</p><p>This independent field test links the same public identity as the main portfolio. Follow the profiles and source records below.</p><nav class="identity-reference-links" aria-label="Public identity sources">' + ''.join(f'<a href="{ESC(p["url"])}" rel="me">{ESC(p["label"])}</a>' for p in selected) + '<a href="/identity/">Full identity &amp; source directory</a><a href="/credentials/">All 37 wallet source records</a><a href="/identity.json">Identity JSON-LD</a></nav><p class="identity-boundary">Profiles and wallet records are source references, not automatic certification, employment, awards or endorsement. Google controls its own identity displays.</p></div></section>'
-    src = re.sub(r'<section class="identity-strip".*?</section>\s*', '', src, flags=re.S)
-    src = src.replace('    <section class="section orientation"', '    ' + block + '\n\n    <section class="section orientation"', 1)
-    css = '\n.identity-strip{padding:36px 0;background:#1b2825;color:#edf1eb;border-top:1px solid #44584f}.identity-strip h2{font:400 clamp(26px,4vw,38px)/1.2 var(--serif);margin:12px 0}.identity-strip .eyebrow{color:#e6c690}.identity-strip p{max-width:65rem;color:#d2ded7}.identity-reference-links{display:flex;flex-wrap:wrap;gap:10px 22px;margin:18px 0}.identity-reference-links a{color:#b2e4d3;padding:6px 0;font-size:14px}.identity-reference-links a:focus-visible{outline:3px solid #e6c690;outline-offset:5px}.identity-strip .identity-boundary{font-size:13px;color:#bdccc5}.site-footer,.site-footer p{color:#bdccc5}\n'
-    if '.identity-strip{padding:' not in src: src = src.replace('</style>', css + '</style>', 1)
+    block = '<section class="identity-strip" id="identity-reference" aria-labelledby="identity-reference-title"><div class="page identity-compact"><div><h2 id="identity-reference-title">Author &amp; source record</h2><p>' + ESC(DATA['name']) + ' · Founder of <a href="' + DATA['organizationUrl'] + '">Rashik - The Awakening</a>.</p></div><nav class="identity-reference-links" aria-label="Public identity sources"><a href="/identity/">Identity &amp; sources</a><a href="/credentials/">37 wallet records</a><a href="/identity.json">Identity JSON-LD</a></nav></div></section>'
+    if '<section class="identity-strip"' in src:
+        src = re.sub(r'[ \t]*<section class="identity-strip".*?</section>', '    ' + block, src, flags=re.S)
+    else:
+        src = src.replace('    <section class="section orientation"', '    ' + block + '\n\n    <section class="section orientation"', 1)
+    css = '\n.identity-strip{padding:16px 0;background:#1b2825;color:#edf1eb;border-top:1px solid #44584f}.identity-compact{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}.identity-strip h2{font:600 13px/1.4 var(--sans);margin:0 0 4px;color:#e6c690}.identity-strip p{font-size:13px;margin:0;color:#d2ded7}.identity-strip a{color:#b2e4d3}.identity-reference-links{display:flex;flex-wrap:wrap;gap:8px 20px}.identity-reference-links a{padding:6px 0;font-size:13px}.identity-strip a:focus-visible{outline:3px solid #e6c690;outline-offset:5px}.site-footer,.site-footer p{color:#bdccc5}\n'
+    src = re.sub(r'\s*\.identity-strip\{padding:[^\n]*\n', '', src)
+    src = src.replace('</style>', css + '</style>', 1)
     src = re.sub(r'\s*<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>', '', src)
     src = src.replace("import('https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js')", "import('/assets/three.module-0.170.0.js')")
     src = src.replace('const canvas = document.getElementById', 'let canvas = document.getElementById')
-    src = src.replace("    const modelObserver = new IntersectionObserver(entries => { modelVisible = entries[0].isIntersecting; }, { threshold: 0.05 });\n    modelObserver.observe(document.querySelector('.model-window'));", "    if ('IntersectionObserver' in window) {\n      const modelObserver = new IntersectionObserver(entries => { modelVisible = entries[0].isIntersecting; }, { threshold: 0.05 });\n      modelObserver.observe(document.querySelector('.model-window'));\n    }\n    const observeResize = resize => { if ('ResizeObserver' in window) new ResizeObserver(resize).observe(canvas); else window.addEventListener('resize', resize); };")
-    src = src.replace('new ResizeObserver(resize).observe(canvas);', 'observeResize(resize);')
-    # Avoid rewriting the helper into a recursive call on repeated builds.
-    src = src.replace("if ('ResizeObserver' in window) observeResize(resize);", "if ('ResizeObserver' in window) new ResizeObserver(resize).observe(canvas);")
-    if 'const replacement = canvas.cloneNode(false)' not in src:
-        src = src.replace("    function startFallback() {\n      const ctx", "    function startFallback() {\n      const replacement = canvas.cloneNode(false); canvas.replaceWith(replacement); canvas = replacement;\n      const ctx")
-    if 'let fallbackLastTime = 0' not in src:
-        src = src.replace('      const draw = time => {', '      let fallbackLastTime = 0;\n      const draw = time => {')
-        src = src.replace('if(!prefersReduced&&!dragging) rotation += .00018*time;', 'const dt = Math.min((time-fallbackLastTime)/1000 || 0,.05); fallbackLastTime=time;\n        if(!prefersReduced&&!dragging) rotation += .055*dt;')
+    # The field-test renderer is source-controlled in index.html. Identity builds
+    # must not rewrite its observer helpers, motion controls or animation clocks.
     src = src.replace('<a href="/llms.txt">llms.txt</a>', '<a href="/identity/">Identity &amp; sources</a>\n        <a href="/credentials/">Credential records</a>\n        <a href="/identity.json">Identity JSON-LD</a>\n        <a href="/llms.txt">llms.txt</a>') if '<a href="/identity/">Identity &amp; sources</a>' not in src else src
+    src = social_metadata(src, host, '/', 'Cognitive Engineering — Interactive Field Test', 'Move ideas, explore the interactive model and test how purpose, cognition and digital systems connect. An independent field test by G.K.M. Jarif Ur Rahim.')
     write(ROOT / 'index.html', src)
     for name in ['llms.txt', 'llms-full.txt']:
         old = (ROOT / name).read_text().split('\n## Independent identity continuity')[0]
@@ -202,7 +216,8 @@ def build_id(output):
     common(output, host)
     for filename, language in [('index.html', 'en'), ('bn/index.html', 'bn')]:
         src = (original / filename).read_text()
-        src = src.replace('https://g.dev/Gkmjarifurrahim', 'https://g.dev/cognitivearchitect')
+        src = src.replace('https://g.dev/Gkmjarifurrahim', 'https://g.dev/cognitivearchitect').replace('https://www.rashik.org/', DATA['organizationUrl'])
+        src = src.replace('Rashik - The Awakening</a> site.', 'Rashik - The Awakening</a> public company profile.')
         # Use the same identity record in existing language variants; retain their narrative.
         oldgraph = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', src, re.S)[1])
         for idx, node in enumerate(oldgraph['@graph']):
@@ -220,8 +235,10 @@ def build_id(output):
         src = src.replace('</style>', '\n.durable-identity .profiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1rem;list-style:none;padding:0}.durable-identity .profiles li{padding:1rem;border:1px solid var(--line);border-radius:.6rem}.kind{display:block;color:var(--muted);font-size:.86rem}.callout{border-left:3px solid var(--accent);padding:.1rem 1rem;margin:1.5rem 0}a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:4px}\n</style>', 1)
         page_title = html.unescape(re.search(r'<title>(.*?)</title>', src, re.S)[1])
         page_description = html.unescape(re.search(r'<meta name="description" content="([^"]*)"', src)[1])
-        metadata = f'<meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:image" content="{host + DATA["portrait"]}"><meta property="og:image:width" content="640"><meta property="og:image:height" content="993"><meta property="og:image:alt" content="{ESC(DATA["name"])} — public portrait"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="{ESC(page_title)}"><meta name="twitter:description" content="{ESC(page_description)}"><meta name="twitter:image" content="{host + DATA["portrait"]}"><meta name="twitter:image:alt" content="{ESC(DATA["name"])} — public portrait">'
-        src = src.replace('</head>', metadata + '\n</head>')
+        src = src.replace('</head>', '<meta name="robots" content="index,follow,max-image-preview:large">\n</head>')
+        social_title = 'Identity & Sources | G.K.M. Jarif Ur Rahim' if language == 'en' else page_title
+        social_description = 'Independent public identity links, source records and work references for G.K.M. Jarif Ur Rahim, founder of Rashik - The Awakening.' if language == 'en' else page_description
+        src = social_metadata(src, host, '/' if language == 'en' else '/bn/', social_title, social_description)
         write(output / filename, src)
     # identity.json includes existing public work records as well as the same Person graph.
     base = profile_graph(host, '/')
@@ -229,12 +246,12 @@ def build_id(output):
     base['@graph'].extend(n for n in existing['@graph'] if n.get('@type') in ['Book', 'ScholarlyArticle'])
     write(output / 'identity.json', json_text(base))
     for name in ['llms.txt', 'llms-full.txt']:
-        old = (original / name).read_text().replace('https://g.dev/Gkmjarifurrahim', 'https://g.dev/cognitivearchitect')
+        old = (original / name).read_text().replace('https://g.dev/Gkmjarifurrahim', 'https://g.dev/cognitivearchitect').replace('https://www.rashik.org/', DATA['organizationUrl'])
         write(output / name, old + llms_section(host) + wallet_text())
     for name in ['favicon-32x32.png', 'favicon-48x48.png', 'apple-touch-icon.png']:
         shutil.copy2(original / name, output / name)
-    write(output / '_headers', '/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: DENY\n/identity.json\n  Content-Type: application/ld+json; charset=utf-8\n/credential-wallet.json\n  Content-Type: application/json; charset=utf-8\n/llms.txt\n  Content-Type: text/plain; charset=utf-8\n/llms-full.txt\n  Content-Type: text/plain; charset=utf-8')
-    write(output / 'README.md', '# Independent Identity Hub\n\nStatic deploy bundle for the existing https://id.jarifurrahim.one host. No backend, functions, database, Manus login or external rendering asset is required. Preserve the current custom domain and provider; do not alter apex DNS. Source and builder: https://github.com/JarifUrRahim/jarifurrahim.github.io/tree/main/tools. Updated 2026-12-11. This package is prepared, not proof of a live Cloudflare deployment.')
+    write(output / '_headers', '/*\n  Cache-Control: no-transform\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: DENY\n/identity.json\n  Content-Type: application/ld+json; charset=utf-8\n/credential-wallet.json\n  Content-Type: application/json; charset=utf-8\n/llms.txt\n  Content-Type: text/plain; charset=utf-8\n/llms-full.txt\n  Content-Type: text/plain; charset=utf-8')
+    write(output / 'README.md', '# Independent Identity Hub\n\nStatic deploy bundle for the existing https://id.jarifurrahim.one host. No backend, functions, database, Manus login or external rendering asset is required. Preserve the current custom domain and provider; do not alter apex DNS. Source and builder: https://github.com/JarifUrRahim/jarifurrahim.github.io/tree/main/tools. Updated 2026-12-11. This reproducible bundle targets the existing jarifurrahim-identity Cloudflare Pages project; live deployment is verified separately.')
 
 
 if __name__ == '__main__':

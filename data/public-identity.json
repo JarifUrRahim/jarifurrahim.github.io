@@ -3,7 +3,12 @@
   "personId": "https://jarifurrahim.one/#person",
   "organizationId": "https://jarifurrahim.one/#organization",
   "name": "G. K. M. Jarif Ur Rahim",
-  "alternateName": ["G.K.M. Jarif Ur Rahim", "Jarif Ur Rahim", "GKM Jarif Ur Rahim", "JarifUrRahim"],
+  "alternateName": [
+    "G.K.M. Jarif Ur Rahim",
+    "Jarif Ur Rahim",
+    "GKM Jarif Ur Rahim",
+    "JarifUrRahim"
+  ],
   "description": "Bangladesh-based educator, technologist and founder of Rashik - The Awakening. His work connects human-centered AI systems, practical learning, career direction and reflection on the human meaning of technology.",
   "workingTitle": "Cognitive System Architect and Engineer",
   "email": "rashik@jarifurrahim.one",
@@ -13,35 +18,166 @@
   "portraitWidth": 640,
   "portraitHeight": 993,
   "profiles": [
-    {"label": "Main professional portfolio", "url": "https://jarifurrahim.one/", "kind": "portfolio", "sameAs": true},
-    {"label": "Identity Hub", "url": "https://id.jarifurrahim.one/", "kind": "independent identity site", "sameAs": true},
-    {"label": "Cognitive Engineering field test", "url": "https://www.jarifurrahim.one/", "kind": "independent field-test site", "sameAs": true},
-    {"label": "Google Search identity reference", "url": "https://www.google.com/search?kgmid=/g/11z1lszj5x", "kind": "Google-controlled public reference", "sameAs": true},
-    {"label": "Google Profile", "url": "https://profile.google.com/cp/Cg0vZy8xMXoxbHN6ajV4", "kind": "Google-controlled public reference", "sameAs": true},
-    {"label": "Wikidata", "url": "https://www.wikidata.org/wiki/Q141902019", "kind": "public identity reference", "sameAs": true},
-    {"label": "Google Developer profile", "url": "https://g.dev/cognitivearchitect", "kind": "developer profile; badges are not automatically certifications", "sameAs": true},
-    {"label": "Build Club Campus profile", "url": "https://campus.buildclub.ai/profiles/019d4032-dc8e-7b58-be7a-706c9d78b008", "kind": "community profile, not employment or endorsement", "sameAs": true},
-    {"label": "Cognitive System YouTube", "url": "https://www.youtube.com/@cognitiveSystem", "kind": "public channel", "sameAs": true},
-    {"label": "Credential.net wallet", "url": "https://www.credential.net/profile/jarifurrahim/wallet", "kind": "public wallet; records have individual provenance", "sameAs": true},
-    {"label": "ORCID", "url": "https://orcid.org/0009-0004-0763-322X", "kind": "researcher identifier", "sameAs": true},
-    {"label": "Google Scholar", "url": "https://scholar.google.com/citations?user=SBKkN_gAAAAJ", "kind": "public research profile", "sameAs": true},
-    {"label": "GitHub", "url": "https://github.com/JarifUrRahim", "kind": "developer profile", "sameAs": true},
-    {"label": "LinkedIn", "url": "https://www.linkedin.com/in/jarifurrahim", "kind": "public professional profile", "sameAs": true},
-    {"label": "Facebook", "url": "https://www.facebook.com/JarifUrRahim/", "kind": "public page", "sameAs": true},
-    {"label": "YouTube — Jarif Ur Rahim", "url": "https://www.youtube.com/@JarifUrRahim", "kind": "public channel", "sameAs": true},
-    {"label": "Instagram", "url": "https://www.instagram.com/jarifurrahim/", "kind": "public profile", "sameAs": true},
-    {"label": "X", "url": "https://x.com/jarifurrahim", "kind": "public profile", "sameAs": true},
-    {"label": "Medium", "url": "https://medium.com/@jarifurrahim", "kind": "public author profile", "sameAs": true},
-    {"label": "AGI House", "url": "https://app.agihouse.org/people/jarifurrahim", "kind": "public community profile", "sameAs": true},
-    {"label": "Luma profile", "url": "https://luma.com/user/Jarifurrahim", "kind": "public community/event profile", "sameAs": true},
-    {"label": "About.me", "url": "https://about.me/jarifurrahim", "kind": "public biography", "sameAs": true},
-    {"label": "Bio link", "url": "https://bio.link/jarifurrahim", "kind": "public profile directory", "sameAs": true}
+    {
+      "label": "Main professional portfolio",
+      "url": "https://jarifurrahim.one/",
+      "kind": "portfolio",
+      "sameAs": true
+    },
+    {
+      "label": "Identity Hub",
+      "url": "https://id.jarifurrahim.one/",
+      "kind": "independent identity site",
+      "sameAs": true
+    },
+    {
+      "label": "Cognitive Engineering field test",
+      "url": "https://www.jarifurrahim.one/",
+      "kind": "independent field-test site",
+      "sameAs": true
+    },
+    {
+      "label": "Google Search identity reference",
+      "url": "https://www.google.com/search?kgmid=/g/11z1lszj5x",
+      "kind": "Google-controlled public reference",
+      "sameAs": true
+    },
+    {
+      "label": "Google Profile",
+      "url": "https://profile.google.com/cp/Cg0vZy8xMXoxbHN6ajV4",
+      "kind": "Google-controlled public reference",
+      "sameAs": true
+    },
+    {
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q141902019",
+      "kind": "public identity reference",
+      "sameAs": true
+    },
+    {
+      "label": "Google Developer profile",
+      "url": "https://g.dev/cognitivearchitect",
+      "kind": "developer profile; badges are not automatically certifications",
+      "sameAs": true
+    },
+    {
+      "label": "Build Club Campus profile",
+      "url": "https://campus.buildclub.ai/profiles/019d4032-dc8e-7b58-be7a-706c9d78b008",
+      "kind": "community profile, not employment or endorsement",
+      "sameAs": true
+    },
+    {
+      "label": "Cognitive System YouTube",
+      "url": "https://www.youtube.com/@cognitiveSystem",
+      "kind": "public channel",
+      "sameAs": true
+    },
+    {
+      "label": "Credential.net wallet",
+      "url": "https://www.credential.net/profile/jarifurrahim/wallet",
+      "kind": "public wallet; records have individual provenance",
+      "sameAs": true
+    },
+    {
+      "label": "ORCID",
+      "url": "https://orcid.org/0009-0004-0763-322X",
+      "kind": "researcher identifier",
+      "sameAs": true
+    },
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=SBKkN_gAAAAJ",
+      "kind": "public research profile",
+      "sameAs": true
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/JarifUrRahim",
+      "kind": "developer profile",
+      "sameAs": true
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/jarifurrahim",
+      "kind": "public professional profile",
+      "sameAs": true
+    },
+    {
+      "label": "Facebook",
+      "url": "https://www.facebook.com/JarifUrRahim/",
+      "kind": "public page",
+      "sameAs": true
+    },
+    {
+      "label": "YouTube — Jarif Ur Rahim",
+      "url": "https://www.youtube.com/@JarifUrRahim",
+      "kind": "public channel",
+      "sameAs": true
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/jarifurrahim/",
+      "kind": "public profile",
+      "sameAs": true
+    },
+    {
+      "label": "X",
+      "url": "https://x.com/jarifurrahim",
+      "kind": "public profile",
+      "sameAs": true
+    },
+    {
+      "label": "Medium",
+      "url": "https://medium.com/@jarifurrahim",
+      "kind": "public author profile",
+      "sameAs": true
+    },
+    {
+      "label": "AGI House",
+      "url": "https://app.agihouse.org/people/jarifurrahim",
+      "kind": "public community profile",
+      "sameAs": true
+    },
+    {
+      "label": "Luma profile",
+      "url": "https://luma.com/user/Jarifurrahim",
+      "kind": "public community/event profile",
+      "sameAs": true
+    },
+    {
+      "label": "About.me",
+      "url": "https://about.me/jarifurrahim",
+      "kind": "public biography",
+      "sameAs": true
+    },
+    {
+      "label": "Bio link",
+      "url": "https://bio.link/jarifurrahim",
+      "kind": "public profile directory",
+      "sameAs": true
+    }
   ],
   "relatedReferences": [
-    {"label": "Rashik - The Awakening", "url": "https://www.rashik.org/", "kind": "organization, not a Person sameAs alias"},
-    {"label": "baZar.rashik", "url": "https://bazar.rashik.org/", "kind": "related project, not a Person sameAs alias"},
-    {"label": "Google Business reference", "url": "https://www.google.com/search?kgmid=/g/11p329z6ck", "kind": "business/service reference; Google controls presentation"},
-    {"label": "Google review action", "url": "https://g.page/r/CUuiNcpHuEUoEBM/", "kind": "review action only; excluded from Person sameAs"}
+    {
+      "label": "Rashik - The Awakening",
+      "url": "https://app.agihouse.org/companies/rashik-the-awakening",
+      "kind": "public company profile; organization reference, not a Person sameAs alias"
+    },
+    {
+      "label": "baZar.rashik",
+      "url": "https://bazar.rashik.org/",
+      "kind": "related project, not a Person sameAs alias"
+    },
+    {
+      "label": "Google Business reference",
+      "url": "https://www.google.com/search?kgmid=/g/11p329z6ck",
+      "kind": "business/service reference; Google controls presentation"
+    },
+    {
+      "label": "Google review action",
+      "url": "https://g.page/r/CUuiNcpHuEUoEBM/",
+      "kind": "review action only; excluded from Person sameAs"
+    }
   ],
   "community": {
     "title": "City Lead — Build Club Khulna",
@@ -51,5 +187,20 @@
     "eventLabel": "Build Club Khulna kickoff — published schedule: December 10, 2026, 10:00 AM–12:00 PM Asia/Dhaka",
     "eventBoundary": "The published schedule is retained as a dated source record. It is not proof that the event occurred or that attendance was completed."
   },
-  "evidenceBoundary": "This owner-maintained directory links public identity and source records. Profiles, community badges and user-uploaded wallet records do not automatically establish formal certification, employment, awards or endorsement. Google independently controls its identity displays, eligibility, indexing and ranking."
+  "evidenceBoundary": "This owner-maintained directory links public identity and source records. Profiles, community badges and user-uploaded wallet records do not automatically establish formal certification, employment, awards or endorsement. Google independently controls its identity displays, eligibility, indexing and ranking.",
+  "organizationUrl": "https://app.agihouse.org/companies/rashik-the-awakening",
+  "socialImages": {
+    "main": {
+      "og": "/assets/main-og-20261211-0e46326a9d.jpg",
+      "x": "/assets/main-x-20261211-549b2d92ae.jpg"
+    },
+    "identity": {
+      "og": "/assets/identity-og-20261211-453c2a9972.jpg",
+      "x": "/assets/identity-x-20261211-bb51ae04e0.jpg"
+    },
+    "experience": {
+      "og": "/assets/experience-og-20261211-c54a678640.jpg",
+      "x": "/assets/experience-x-20261211-27f7ee43ac.jpg"
+    }
+  }
 }
