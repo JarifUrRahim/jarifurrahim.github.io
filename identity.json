@@ -1,0 +1,121 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.jarifurrahim.one/#website",
+      "url": "https://www.jarifurrahim.one/",
+      "name": "Architecture of cognitive engineering",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://jarifurrahim.one/#person"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://www.jarifurrahim.one/identity/#profile",
+      "url": "https://www.jarifurrahim.one/identity/",
+      "name": "G. K. M. Jarif Ur Rahim — Public Identity & Sources",
+      "dateModified": "2026-12-11",
+      "inLanguage": "en",
+      "mainEntity": {
+        "@id": "https://jarifurrahim.one/#person"
+      },
+      "isPartOf": {
+        "@id": "https://www.jarifurrahim.one/#website"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://jarifurrahim.one/#person",
+      "name": "G. K. M. Jarif Ur Rahim",
+      "alternateName": [
+        "G.K.M. Jarif Ur Rahim",
+        "Jarif Ur Rahim",
+        "GKM Jarif Ur Rahim",
+        "JarifUrRahim"
+      ],
+      "description": "Bangladesh-based educator, technologist and founder of Rashik - The Awakening. His work connects human-centered AI systems, practical learning, career direction and reflection on the human meaning of technology.",
+      "jobTitle": [
+        "Cognitive System Architect and Engineer",
+        "Founder & Lead Consultant",
+        "Educator",
+        "Technologist",
+        "Career Strategist",
+        "Spiritual Consultant"
+      ],
+      "url": "https://jarifurrahim.one/",
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://www.jarifurrahim.one/assets/jarif-portrait-20261211.webp",
+        "url": "https://www.jarifurrahim.one/assets/jarif-portrait-20261211.webp",
+        "width": 640,
+        "height": 993,
+        "caption": "G. K. M. Jarif Ur Rahim — public portrait"
+      },
+      "email": "rashik@jarifurrahim.one",
+      "telephone": "+8801973843752",
+      "nationality": {
+        "@type": "Country",
+        "name": "Bangladesh"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Jashore",
+        "addressCountry": "BD"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ORCID",
+        "value": "0009-0004-0763-322X",
+        "url": "https://orcid.org/0009-0004-0763-322X"
+      },
+      "worksFor": {
+        "@id": "https://jarifurrahim.one/#organization"
+      },
+      "knowsAbout": [
+        "Human-centered AI systems",
+        "Prompt engineering",
+        "Computer science education",
+        "Career strategy",
+        "Digital systems",
+        "Responsible technology"
+      ],
+      "sameAs": [
+        "https://jarifurrahim.one/",
+        "https://id.jarifurrahim.one/",
+        "https://www.jarifurrahim.one/",
+        "https://www.google.com/search?kgmid=/g/11z1lszj5x",
+        "https://profile.google.com/cp/Cg0vZy8xMXoxbHN6ajV4",
+        "https://www.wikidata.org/wiki/Q141902019",
+        "https://g.dev/cognitivearchitect",
+        "https://campus.buildclub.ai/profiles/019d4032-dc8e-7b58-be7a-706c9d78b008",
+        "https://www.youtube.com/@cognitiveSystem",
+        "https://www.credential.net/profile/jarifurrahim/wallet",
+        "https://orcid.org/0009-0004-0763-322X",
+        "https://scholar.google.com/citations?user=SBKkN_gAAAAJ",
+        "https://github.com/JarifUrRahim",
+        "https://www.linkedin.com/in/jarifurrahim",
+        "https://www.facebook.com/JarifUrRahim/",
+        "https://www.youtube.com/@JarifUrRahim",
+        "https://www.instagram.com/jarifurrahim/",
+        "https://x.com/jarifurrahim",
+        "https://medium.com/@jarifurrahim",
+        "https://app.agihouse.org/people/jarifurrahim",
+        "https://luma.com/user/Jarifurrahim",
+        "https://about.me/jarifurrahim",
+        "https://bio.link/jarifurrahim"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://jarifurrahim.one/#organization",
+      "name": "Rashik - The Awakening",
+      "url": "https://www.rashik.org/",
+      "founder": {
+        "@id": "https://jarifurrahim.one/#person"
+      },
+      "slogan": "Reconnecting Intelligence With The Soul"
+    }
+  ]
+}

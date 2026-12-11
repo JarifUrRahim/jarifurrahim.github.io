@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://id.jarifurrahim.one/#website",
+      "url": "https://id.jarifurrahim.one/",
+      "name": "G. K. M. Jarif Ur Rahim — Identity Hub",
+      "inLanguage": [
+        "en",
+        "bn"
+      ],
+      "about": {
+        "@id": "https://jarifurrahim.one/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://jarifurrahim.one/#person",
+      "name": "G. K. M. Jarif Ur Rahim",
+      "alternateName": [
+        "Jarif Ur Rahim",
+        "GKM Jarif Ur Rahim",
+        "Jarif",
+        "Jarifurrahim",
+        "Rashik"
+      ],
+      "description": "Bangladeshi Cognitive System Architect and Engineer, educator and technologist, and founder of Rashik - The Awakening. His work connects education, practical AI and prompt-engineering, digital systems, career direction, and reflection on the human meaning of technology.",
+      "jobTitle": "Cognitive System Architect and Engineer",
+      "url": "https://id.jarifurrahim.one/",
+      "nationality": {
+        "@type": "Country",
+        "name": "Bangladesh"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Jashore",
+        "addressCountry": "BD"
+      },
+      "email": "rashik@jarifurrahim.one",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ORCID",
+        "value": "0009-0004-0763-322X",
+        "url": "https://orcid.org/0009-0004-0763-322X"
+      },
+      "worksFor": {
+        "@id": "https://jarifurrahim.one/#organization"
+      },
+      "knowsAbout": [
+        "Artificial intelligence",
+        "Prompt engineering",
+        "Python",
+        "Computer science education",
+        "Digital systems",
+        "Career strategy"
+      ],
+      "sameAs": [
+        "https://jarifurrahim.one/",
+        "https://www.wikidata.org/wiki/Q141902019",
+        "https://orcid.org/0009-0004-0763-322X",
+        "https://scholar.google.com/citations?user=SBKkN_gAAAAJ",
+        "https://github.com/JarifUrRahim",
+        "https://www.linkedin.com/in/jarifurrahim",
+        "https://www.facebook.com/JarifUrRahim/",
+        "https://www.youtube.com/@JarifUrRahim",
+        "https://www.instagram.com/jarifurrahim/",
+        "https://x.com/jarifurrahim",
+        "https://medium.com/@jarifurrahim",
+        "https://g.dev/Gkmjarifurrahim",
+        "https://app.agihouse.org/people/jarifurrahim",
+        "https://www.credential.net/profile/jarifurrahim/wallet",
+        "https://about.me/jarifurrahim",
+        "https://bio.link/jarifurrahim",
+        "https://www.amazon.com/shop/influencer-6497d925"
+      ],
+      "subjectOf": [
+        {
+          "@id": "https://id.jarifurrahim.one/#work-living-book"
+        },
+        {
+          "@id": "https://id.jarifurrahim.one/#paper-riws"
+        },
+        {
+          "@id": "https://id.jarifurrahim.one/#paper-ruh"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://jarifurrahim.one/#organization",
+      "name": "Rashik - The Awakening",
+      "url": "https://www.rashik.org/",
+      "founder": {
+        "@id": "https://jarifurrahim.one/#person"
+      },
+      "slogan": "Reconnecting Intelligence With The Soul",
+      "sameAs": [
+        "https://www.rashik.org/",
+        "https://rashik.one/",
+        "https://bazar.rashik.org/",
+        "https://app.agihouse.org/companies/rashik-the-awakening"
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://id.jarifurrahim.one/#work-living-book",
+      "name": "Reconnecting Intelligence With The Soul: Agency, Responsibility, and System Design in the Age of AI",
+      "url": "https://zenodo.org/records/21895928",
+      "author": {
+        "@id": "https://jarifurrahim.one/#person"
+      },
+      "inLanguage": "en",
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://id.jarifurrahim.one/#paper-riws",
+      "name": "Reconnecting Intelligence With The Soul: A Foundational Framework for the Convergence of Consciousness, Knowledge, and Artificial Intelligence",
+      "url": "https://doi.org/10.5281/zenodo.18843249",
+      "author": {
+        "@id": "https://jarifurrahim.one/#person"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.18843249"
+      },
+      "genre": "Research paper"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://id.jarifurrahim.one/#paper-ruh",
+      "name": "The Ruh Doctrine v2: Consciousness, Free Will, and the Philosophical Bridge Between Tawhid and Trinitarian Unity",
+      "url": "https://doi.org/10.5281/zenodo.18842100",
+      "author": {
+        "@id": "https://jarifurrahim.one/#person"
+      },
+      "datePublished": "2026-03-02",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.18842100"
+      },
+      "genre": "Preprint"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+# G. K. M. Jarif Ur Rahim — Public Identity Record
+
+Snapshot date: 2026-12-01. This is a human-maintained summary of public information, not a promise of ranking, Knowledge Panel display, or use by any AI service. Consult the linked primary records for the latest versions.
+
+## Identity
+- Preferred name: G. K. M. Jarif Ur Rahim
+- Professional title: Cognitive System Architect and Engineer
+- Public name variants appearing in profile sources: Jarif Ur Rahim; GKM Jarif Ur Rahim; Jarif; Jarifurrahim; Rashik.
+- Location: Jashore, Bangladesh. No street address or exact coordinates are published here.
+- Canonical Person identifier: https://jarifurrahim.one/#person
+- Identity hub: https://id.jarifurrahim.one/
+- Main portfolio: https://jarifurrahim.one/
+- Wikidata: https://www.wikidata.org/wiki/Q141902019
+- ORCID: https://orcid.org/0009-0004-0763-322X
+- Google Scholar: https://scholar.google.com/citations?user=SBKkN_gAAAAJ
+
+## Public profile
+“Reconnecting Intelligence With The Soul” is the guiding phrase associated with G. K. M. Jarif Ur Rahim’s public work and Rashik - The Awakening. He is a Bangladeshi Cognitive System Architect and Engineer, educator and technologist, and the founder of Rashik - The Awakening. His work connects education, practical AI and prompt-engineering, digital systems, career direction, and reflection on the human meaning of technology. Across these areas, his stated focus is to make ideas useful in real life while keeping people at the centre.
+
+## Education
+- B.Sc. in Computer Science and Engineering, Northern University of Business and Technology, 2023–2027; expected completion in 2027. This is an in-progress degree, not a completed credential.
+
+## Dated work and activity
+- Lab Assistant — 2023.
+- Junior Instructor at Khanjahan Ali College — February 2024 to December 2025.
+- In-person AI and prompt-engineering training activity at Mangrove Institute of Science and Technology (MIST), Khulna — March to July 2026, including an AI project lab with 40 students. This is recorded as a dated learning activity; no current employment title is asserted for it.
+- Volunteer City Lead, Build Club Khulna.
+- Founder of Rashik - The Awakening.
+
+## Selected public work
+- Reconnecting Intelligence With The Soul: Agency, Responsibility, and System Design in the Age of AI — Zenodo record: https://zenodo.org/records/21895928. The record describes this as a living book and makes it freely accessible.
+- Reconnecting Intelligence With The Soul: A Foundational Framework for the Convergence of Consciousness, Knowledge, and Artificial Intelligence — DOI: https://doi.org/10.5281/zenodo.18843249.
+- The Ruh Doctrine v2: Consciousness, Free Will, and the Philosophical Bridge Between Tawhid and Trinitarian Unity — DOI: https://doi.org/10.5281/zenodo.18842100. The Zenodo record identifies this as a preprint and says it is not peer reviewed.
+
+## Organization
+- Rashik - The Awakening: https://www.rashik.org/
+- Related public sites: https://rashik.one/ and https://bazar.rashik.org/
+- AGI House organization profile: https://app.agihouse.org/companies/rashik-the-awakening
+
+## Public profiles and accounts
+- Google Developer: https://g.dev/Gkmjarifurrahim
+- AGI House: https://app.agihouse.org/people/jarifurrahim
+- LinkedIn: https://www.linkedin.com/in/jarifurrahim
+- Facebook: https://www.facebook.com/JarifUrRahim/
+- YouTube: https://www.youtube.com/@JarifUrRahim
+- Instagram: https://www.instagram.com/jarifurrahim/
+- X: https://x.com/jarifurrahim
+- Medium: https://medium.com/@jarifurrahim
+- GitHub: https://github.com/JarifUrRahim
+- Credential wallet: https://www.credential.net/profile/jarifurrahim/wallet
+- About.me: https://about.me/jarifurrahim
+- Bio link: https://bio.link/jarifurrahim
+- Amazon creator storefront: https://www.amazon.com/shop/influencer-6497d925
+
+## Contact
+- Public email: rashik@jarifurrahim.one
+
+## Machine-readable profile
+- JSON-LD graph: https://id.jarifurrahim.one/identity.json
+- English profile page: https://id.jarifurrahim.one/
+- Bengali profile page: https://id.jarifurrahim.one/bn/

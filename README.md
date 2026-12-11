@@ -25,3 +25,29 @@ The repository includes a canonical URL, Open Graph/Twitter card fields, Schema.
 ## Publishing
 
 GitHub Pages publishes the `main` branch from the repository root. The requested custom host is `www.jarifurrahim.one`; the apex `jarifurrahim.one` remains a separate site and will be left unchanged.
+
+## Independent identity continuity — December 11, 2026
+
+The field-test experience remains distinct from the main portfolio. An always-visible author/source section links `/identity/`, `/credentials/` and `/identity.json`. These static pages do not require the main Manus host, its database, login or JavaScript. The canonical entity identifier is `https://jarifurrahim.one/#person`; each distinct page keeps its own `www` canonical URL. The same Person ID is a semantic reference, not a request to fetch the main server.
+
+`data/public-identity.json` is the dated identity source. `data/credential-wallet-source-2026-12-11.json` freezes the previously verified 37 public wallet source records, 13 issuer labels and 35 user-uploaded labels. Exact titles, issuer labels, wallet dates, distinct URLs and source boundaries are retained. Google review destinations are actions, not Person `sameAs` aliases. Visible public content, JSON-LD and both llms files use the same source. They do not guarantee indexing, rankings, Knowledge Panel availability or AI citations.
+
+The pinned Three.js 0.170.0 module and MIT license are vendored under `assets/`. The model no longer requires a third-party CDN. New identity and credential pages contain no executable JavaScript; the existing field test remains progressively enhanced.
+
+### Rebuilding and testing
+
+```sh
+python3 tools/build_identity.py --www
+python3 tools/validate_identity.py
+```
+
+The same public dataset builds a portable package for the existing identity subdomain:
+
+```sh
+python3 tools/build_identity.py --id-output /absolute/path/to/identity-static-site
+python3 tools/validate_identity.py --id-output /absolute/path/to/identity-static-site
+```
+
+Install `beautifulsoup4` for the validator. The builder itself uses only Python's standard library. `tools/identity-hub-original/` retains the public December 11 identity-site snapshot for recovery; it is excluded from crawling and the sitemap. The portable package preserves the existing bilingual narrative and publication references, while adding current public source information in English. No apex DNS, main portfolio backend, consultation flow, pricing, payments, customer data or article content is changed.
+
+An independent static site can keep identity evidence discoverable during another host's outage. It cannot preserve the main site's individual URL indexing or rankings by itself. GitHub Pages has documented usage limits; free hosting is not an uptime SLA. A separately deployed Cloudflare identity hub provides provider diversity once its actual project and account access are verified. A generated bundle alone is not proof of live Cloudflare publication.

@@ -19,10 +19,108 @@ The page also contrasts a photograph and a stylized portrait of the architect as
 - The author's stated professional title is Cognitive System Architect and Engineer.
 - Professional portfolio: https://jarifurrahim.one/
 - Public profile: https://github.com/JarifUrRahim
-- Google Developer profile: https://g.dev/Gkmjarifurrahim
+- Google Developer profile: https://g.dev/cognitivearchitect
 - ORCID record: https://orcid.org/0009-0004-0763-322X
 - LinkedIn profile: https://www.linkedin.com/in/jarifurrahim/
-- YouTube channel: https://www.youtube.com/@JarifUrRahim
+- YouTube channel: https://www.youtube.com/@cognitiveSystem
 - Expanded site context: https://www.jarifurrahim.one/llms-full.txt
 
 Project summaries here are concise signposts. Follow each linked source for its own scope, evidence, and limitations. Structured data and agent-readable files describe the page; they do not guarantee crawling, indexing, ranking, citations, or independent validation.
+
+## Independent identity continuity
+- Owner: G. K. M. Jarif Ur Rahim
+- Canonical Person identifier: https://jarifurrahim.one/#person
+- Identity directory: https://www.jarifurrahim.one/identity/
+- Machine-readable identity: https://www.jarifurrahim.one/identity.json
+- Source record index: https://www.jarifurrahim.one/credentials/
+- Wallet JSON snapshot: https://www.jarifurrahim.one/credential-wallet.json
+- Contact: rashik@jarifurrahim.one; WhatsApp https://wa.me/8801973843752
+- Working title: Cognitive System Architect and Engineer — owner-described professional positioning.
+- Organization: Rashik - The Awakening — https://www.rashik.org/
+- Philosophy: Reconnecting Intelligence With The Soul
+- Updated: 2026-12-11
+This static site does not need the main Manus portfolio, its database or login to render identity facts. It is not a full portfolio mirror and does not guarantee indexing, rankings, AI citations or preservation of the main site's URLs during outages.
+
+## Public identity references
+- Main professional portfolio: https://jarifurrahim.one/ — portfolio
+- Identity Hub: https://id.jarifurrahim.one/ — independent identity site
+- Cognitive Engineering field test: https://www.jarifurrahim.one/ — independent field-test site
+- Google Search identity reference: https://www.google.com/search?kgmid=/g/11z1lszj5x — Google-controlled public reference
+- Google Profile: https://profile.google.com/cp/Cg0vZy8xMXoxbHN6ajV4 — Google-controlled public reference
+- Wikidata: https://www.wikidata.org/wiki/Q141902019 — public identity reference
+- Google Developer profile: https://g.dev/cognitivearchitect — developer profile; badges are not automatically certifications
+- Build Club Campus profile: https://campus.buildclub.ai/profiles/019d4032-dc8e-7b58-be7a-706c9d78b008 — community profile, not employment or endorsement
+- Cognitive System YouTube: https://www.youtube.com/@cognitiveSystem — public channel
+- Credential.net wallet: https://www.credential.net/profile/jarifurrahim/wallet — public wallet; records have individual provenance
+- ORCID: https://orcid.org/0009-0004-0763-322X — researcher identifier
+- Google Scholar: https://scholar.google.com/citations?user=SBKkN_gAAAAJ — public research profile
+- GitHub: https://github.com/JarifUrRahim — developer profile
+- LinkedIn: https://www.linkedin.com/in/jarifurrahim — public professional profile
+- Facebook: https://www.facebook.com/JarifUrRahim/ — public page
+- YouTube — Jarif Ur Rahim: https://www.youtube.com/@JarifUrRahim — public channel
+- Instagram: https://www.instagram.com/jarifurrahim/ — public profile
+- X: https://x.com/jarifurrahim — public profile
+- Medium: https://medium.com/@jarifurrahim — public author profile
+- AGI House: https://app.agihouse.org/people/jarifurrahim — public community profile
+- Luma profile: https://luma.com/user/Jarifurrahim — public community/event profile
+- About.me: https://about.me/jarifurrahim — public biography
+- Bio link: https://bio.link/jarifurrahim — public profile directory
+
+## Community source context
+The owner reports being onboarded as City Lead for Build Club Khulna. This is community-role context, not a certification, employment claim, award or endorsement of consulting services.
+- Campus: https://campus.buildclub.ai/profiles/019d4032-dc8e-7b58-be7a-706c9d78b008
+- Published event record: https://luma.com/sfwrow5g
+- Build Club Khulna kickoff — published schedule: December 10, 2026, 10:00 AM–12:00 PM Asia/Dhaka
+The published schedule is retained as a dated source record. It is not proof that the event occurred or that attendance was completed.
+
+## Related organization and action references
+- Rashik - The Awakening: https://www.rashik.org/ — organization, not a Person sameAs alias
+- baZar.rashik: https://bazar.rashik.org/ — related project, not a Person sameAs alias
+- Google Business reference: https://www.google.com/search?kgmid=/g/11p329z6ck — business/service reference; Google controls presentation
+- Google review action: https://g.page/r/CUuiNcpHuEUoEBM/ — review action only; excluded from Person sameAs
+
+This owner-maintained directory links public identity and source records. Profiles, community badges and user-uploaded wallet records do not automatically establish formal certification, employment, awards or endorsement. Google independently controls its identity displays, eligibility, indexing and ranking.
+
+## Credential.net wallet source records
+- Original public wallet: https://www.credential.net/profile/jarifurrahim/wallet
+- Snapshot date: 2026-12-11
+- Source method: Public browser-rendered wallet; all 37 cards loaded through the page scroll container without sign-in.
+- Source records: 37; issuer labels: 13; user-uploaded labels: 35
+Wallet-listed is not automatically issuer-verified. Repeated titles with distinct source URLs are not counted as separate qualifications. Wallet dates are preserved as wallet dates, not inferred issue/expiry dates.
+- Introduction to Gemini for Education — Google for Education — 2026-11-30 — https://www.credential.net/c75d002e-1070-4682-a528-f5ff676eb5d4 — wallet-listed; no user-uploaded label displayed
+- Manus for Product Managers - Certificate — Manus Academy — 2026-11-25 — https://www.credential.net/06415fc3-282b-430e-8092-246f22f2304d?username=jarifurrahim — wallet-listed; user-uploaded
+- Manus for Finance - Certificate — Manus Academy — 2026-11-25 — https://www.credential.net/0b7c2f65-9731-4249-a0f7-3e1e834955ca?username=jarifurrahim — wallet-listed; user-uploaded
+- Manus Intermediate Certificate — Manus Academy — 2026-11-24 — https://www.credential.net/95bf3aac-aed9-498a-aad9-0d233b76ad74?username=jarifurrahim — wallet-listed; user-uploaded
+- Manus New Features Certificate — Manus Academy — 2026-11-24 — https://www.credential.net/6bed7f39-6660-483c-abae-1ce572b70d48?username=jarifurrahim — wallet-listed; user-uploaded
+- Manus Team Plan for Admins Certificate — Manus Academy — 2026-11-24 — https://www.credential.net/40c27d91-21c5-48ff-88e1-9d857fb51b09?username=jarifurrahim — wallet-listed; user-uploaded
+- Proofpoint Certified Email Identity Protection Specialist — Proofpoint Cybersecurity Academy — 2026-10-01 — https://www.credential.net/994a7bc2-8bad-43d7-8a6a-d99ce0ec4e8b?username=jarifurrahim — wallet-listed; user-uploaded; This user-uploaded wallet record is distinct from the separate Credly issuer-verification record; their source dates are not conflated.
+- ChatGPT Work: Al Tasks You Can Delegate Today — LinkedIn Learning — 2026-09-22 — https://www.credential.net/892709f8-5920-4935-9d93-cf43c56ab7e2?username=jarifurrahim — wallet-listed; user-uploaded
+- Know where to leverage AI in your classroom — Microsoft — 2026-09-15 — https://www.credential.net/e41d4c33-32fc-4272-9baf-ebed4c355cdd?username=jarifurrahim — wallet-listed; user-uploaded; A wallet-listed learning/assessment record, not presented as a Microsoft Certification or proof of passing an official exam.
+- Design extensibility of AI solutions — Microsoft — 2026-09-09 — https://www.credential.net/1f35f976-46bf-4528-ba5f-b0b7ef92821b?username=jarifurrahim — wallet-listed; user-uploaded; A wallet-listed learning/assessment record, not presented as a Microsoft Certification or proof of passing an official exam.
+- Monitor, analyze, and tune AI agents — Microsoft — 2026-09-09 — https://www.credential.net/d4497aac-6ae5-4c83-8631-616fef5948d3?username=jarifurrahim — wallet-listed; user-uploaded; A wallet-listed learning/assessment record, not presented as a Microsoft Certification or proof of passing an official exam.
+- Manage testing AI-powered business solutions — Microsoft — 2026-09-09 — https://www.credential.net/0a1d7479-1085-4ddd-90d4-3fd54b776226?username=jarifurrahim — wallet-listed; user-uploaded; A wallet-listed learning/assessment record, not presented as a Microsoft Certification or proof of passing an official exam.
+- Design ALM process for AI-powered business solutions — Microsoft — 2026-09-09 — https://www.credential.net/f99550f7-dd47-49d4-aa00-3b85999351be?username=jarifurrahim — wallet-listed; user-uploaded; A wallet-listed learning/assessment record, not presented as a Microsoft Certification or proof of passing an official exam.
+- Design AI agents for business solutions — Microsoft — 2026-09-09 — https://www.credential.net/c41db98b-5f0d-4929-9c60-377310daff5a?username=jarifurrahim — wallet-listed; user-uploaded; A wallet-listed learning/assessment record, not presented as a Microsoft Certification or proof of passing an official exam.
+- Orchestrate configuration of prebuilt agents and apps — Microsoft — 2026-09-09 — https://www.credential.net/ffd612f9-867d-4c11-853d-1df83e9b6cb2?username=jarifurrahim — wallet-listed; user-uploaded; A wallet-listed learning/assessment record, not presented as a Microsoft Certification or proof of passing an official exam.
+- Evaluate costs and benefits of AI solutions — Microsoft — 2026-09-09 — https://www.credential.net/e44a0c1c-ec2a-45b0-aca0-16f807b8cbcc?username=jarifurrahim — wallet-listed; user-uploaded; A wallet-listed learning/assessment record, not presented as a Microsoft Certification or proof of passing an official exam.
+- Introduction to generative AI and agents — Microsoft — 2026-09-09 — https://www.credential.net/046bdfe8-ff86-452a-a66a-c7973187322e?username=jarifurrahim — wallet-listed; user-uploaded; A wallet-listed learning/assessment record, not presented as a Microsoft Certification or proof of passing an official exam.
+- Design responsible AI security, governance, risk management, and compliance — Microsoft — 2026-09-09 — https://www.credential.net/225a239f-0208-4e86-950c-6e03e55244e2?username=jarifurrahim — wallet-listed; user-uploaded; A wallet-listed learning/assessment record, not presented as a Microsoft Certification or proof of passing an official exam.
+- Introduction to agentic AI business solutions — Microsoft — 2026-09-08 — https://www.credential.net/cdc9e5a9-9dd3-4bfb-afac-e92ca6682f06?username=jarifurrahim — wallet-listed; user-uploaded; A wallet-listed learning/assessment record, not presented as a Microsoft Certification or proof of passing an official exam.
+- Analyze requirements for AI-powered business solutions — Microsoft — 2026-09-08 — https://www.credential.net/87386d68-5fd6-4b70-acdf-ba023c582c3e?username=jarifurrahim — wallet-listed; user-uploaded; A wallet-listed learning/assessment record, not presented as a Microsoft Certification or proof of passing an official exam.
+- Design overall AI strategy for business solutions — Microsoft — 2026-09-08 — https://www.credential.net/7583412d-c2ca-404b-81a3-eb585f518c90?username=jarifurrahim — wallet-listed; user-uploaded; A wallet-listed learning/assessment record, not presented as a Microsoft Certification or proof of passing an official exam.
+- EF SET English Certificate — EF SET — 2026-08-24 — https://www.credential.net/0bc031f6-0d34-48af-b3c6-60ccd51a1bc4?username=jarifurrahim — wallet-listed; user-uploaded
+- LinkedIn Marketing Strategy Certification — LinkedIn Marketing Academy — 2026-08-08 — https://www.credential.net/2be9902c-912d-4aeb-a764-0b797e17aa46?username=jarifurrahim — wallet-listed; user-uploaded
+- Gemini Certified Educator — Google for Education — 2026-07-11 — https://www.credential.net/0a3f262b-f42c-49ac-869e-d50a559eac91 — wallet-listed; no user-uploaded label displayed; The public wallet contains two listings for this same title and date, with different source URLs. Both source records are preserved; this does not count as two separate qualifications.
+- Gemini Certified Educator — Google for Education — 2026-07-11 — https://www.credential.net/9f83fede-30ab-4343-ad49-c2c05a12be5d?username=jarifurrahim — wallet-listed; user-uploaded; The public wallet contains two listings for this same title and date, with different source URLs. Both source records are preserved; this does not count as two separate qualifications.
+- 28-Day AI Challenge — Masterly — 2026-06-23 — https://www.credential.net/bd2992d6-a987-4ffc-8266-e9c51c4268d9?username=jarifurrahim — wallet-listed; user-uploaded
+- AI Fluency for Small Businesses — Claude Academy — 2026-06-20 — https://www.credential.net/149c5683-d349-44ed-8960-7e5313e66b54?username=jarifurrahim — wallet-listed; user-uploaded
+- AI Fluency for Small Businesses — Anthropic Education — 2026-06-20 — https://www.credential.net/f6f9017a-e553-4c7d-9fc7-a3c4591d4896?username=jarifurrahim — wallet-listed; user-uploaded
+- AI Fluency for educators — Claude Academy — 2026-06-19 — https://www.credential.net/7c8b9d4a-6dbe-4714-8e79-aec8350a6511?username=jarifurrahim — wallet-listed; user-uploaded
+- Manus Advanced Certificate — Manus Academy — 2026-04-06 — https://www.credential.net/903fea3b-668f-4fa1-9695-097eb292c7ee?username=jarifurrahim — wallet-listed; user-uploaded
+- Introduction to Generative AI — Google Cloud — 2026-02-03 — https://www.credential.net/2aa1fbef-9808-4d65-8940-4bb479210cf9?username=jarifurrahim — wallet-listed; user-uploaded
+- Marketing and Communications — International Business Management Institute — 2026-02-01 — https://www.credential.net/e8bfb373-6887-47b5-80f6-530d9408f210?username=jarifurrahim — wallet-listed; user-uploaded
+- Google AI for K12 Educators — Google for Education — 2025-11-15 — https://www.credential.net/271a693b-23c4-4c02-b552-4efd0923382d?username=jarifurrahim — wallet-listed; user-uploaded
+- Introduction to Google Admin Console — Google for Education — 2025-11-15 — https://www.credential.net/2ec71a6b-3e57-4f50-9ed5-30c3c5322849?username=jarifurrahim — wallet-listed; user-uploaded
+- Joined the Google Developer Program — Google Developer Program — 2025-09-17 — https://www.credential.net/aac0fec1-d785-4be6-84db-53b19ced258a?username=jarifurrahim — wallet-listed; user-uploaded; A user-uploaded community/program badge record, not a formal certification, employment record, or endorsement.
+- Google Cloud Innovator — Google Developer Program — 2025-09-17 — https://www.credential.net/e148d9a2-449a-41dd-b096-1e3b30f2c448?username=jarifurrahim — wallet-listed; user-uploaded; A user-uploaded community/program badge record, not a formal certification, employment record, or endorsement.
+- Google Cloud & NVIDIA community member — Google Developer Program — 2025-09-17 — https://www.credential.net/28acbaf2-29ae-4e6c-b30e-9b211746caab?username=jarifurrahim — wallet-listed; user-uploaded; A user-uploaded community/program badge record, not a formal certification, employment record, or endorsement.

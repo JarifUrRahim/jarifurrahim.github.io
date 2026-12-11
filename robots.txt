@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
-
+Disallow: /tools/
+Disallow: /data/
 Sitemap: https://www.jarifurrahim.one/sitemap.xml

@@ -1,0 +1,35 @@
+# G. K. M. Jarif Ur Rahim
+
+> “Reconnecting Intelligence With The Soul.” G. K. M. Jarif Ur Rahim is a Bangladeshi Cognitive System Architect and Engineer, educator and technologist, and founder of Rashik - The Awakening. His work connects education, practical AI and prompt-engineering, digital systems, career direction, and reflection on the human meaning of technology. Based in Jashore, Bangladesh.
+
+This is a concise, human-maintained summary of public information. It is not a claim of special search-engine or AI ranking treatment. Check the linked primary records for the latest details.
+
+## Identity
+- Professional title: Cognitive System Architect and Engineer
+- Identity hub: <https://id.jarifurrahim.one/>
+- Stable Person identifier used by the main site: <https://jarifurrahim.one/#person>
+- Main portfolio: <https://jarifurrahim.one/>
+- Wikidata: <https://www.wikidata.org/wiki/Q141902019>
+- ORCID: <https://orcid.org/0009-0004-0763-322X>
+- Google Scholar: <https://scholar.google.com/citations?user=SBKkN_gAAAAJ>
+
+## Profiles
+- [Google Developer profile](https://g.dev/Gkmjarifurrahim)
+- [AGI House profile](https://app.agihouse.org/people/jarifurrahim)
+- [LinkedIn](https://www.linkedin.com/in/jarifurrahim)
+- [Facebook](https://www.facebook.com/JarifUrRahim/)
+- [YouTube](https://www.youtube.com/@JarifUrRahim)
+- [Instagram](https://www.instagram.com/jarifurrahim/)
+- [X](https://x.com/jarifurrahim)
+- [Medium](https://medium.com/@jarifurrahim)
+- [GitHub](https://github.com/JarifUrRahim)
+
+## Selected work
+- [Living book record](https://zenodo.org/records/21895928)
+- [RIWS research paper](https://doi.org/10.5281/zenodo.18843249)
+- [The Ruh Doctrine v2 preprint](https://doi.org/10.5281/zenodo.18842100)
+- [Rashik - The Awakening](https://www.rashik.org/)
+
+## Machine-readable details
+- [JSON-LD graph](https://id.jarifurrahim.one/identity.json)
+- [Full identity and work summary](https://id.jarifurrahim.one/llms-full.txt)
