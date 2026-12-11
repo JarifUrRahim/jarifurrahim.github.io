@@ -51,7 +51,7 @@ python3 tools/build_identity.py --www
 python3 tools/validate_identity.py
 ```
 
-The 20 regression tests include exact source tuples, metadata/image dimensions, compact source navigation, observer safety and a single fallback animation clock. Identity builds preserve the source-controlled interactive renderer rather than applying legacy JavaScript substitutions. Repeated builds must leave the generated files unchanged; CI checks committed source/output parity.
+The regression tests include exact source tuples, metadata/image dimensions, compact source navigation, observer safety and a single fallback animation clock. Identity builds preserve the source-controlled interactive renderer rather than applying legacy JavaScript substitutions. Repeated builds must leave the generated files unchanged; CI checks committed source/output parity.
 
 The same public dataset builds a portable package for the existing identity subdomain:
 
@@ -60,14 +60,34 @@ python3 tools/build_identity.py --id-output /absolute/path/to/identity-static-si
 python3 tools/validate_identity.py --id-output /absolute/path/to/identity-static-site
 ```
 
-Install `beautifulsoup4` and `Pillow` for the validator. The builder itself uses only Python's standard library. `tools/identity-hub-original/` retains the public December 11 identity-site snapshot for recovery; it is excluded from crawling and the sitemap. The portable package preserves the existing bilingual narrative and publication references, while adding current public source information in English. No apex DNS, main portfolio backend, consultation flow, pricing, payments, customer data or article content is changed.
+Install `beautifulsoup4` and `Pillow` for the validator. The builder itself uses only Python's standard library. `tools/identity-hub-original/` retains the public December 11 identity-site snapshot for recovery; it is excluded from crawling and the sitemap. The portable package preserves the existing bilingual narrative and publication references, while adding language-aware English/Bengali source boundaries. The credentials destination remains English and is labelled from the Bengali page. No apex DNS, main portfolio backend, consultation flow, pricing, payments, customer data or article content is changed.
 
 An independent static site can keep identity evidence discoverable during another host's outage. It cannot preserve the main site's individual URL indexing or rankings by itself. GitHub Pages has documented usage limits; free hosting is not an uptime SLA. The separate identity hub is now confirmed as the existing `jarifurrahim-identity` Cloudflare Pages project, with active `id.jarifurrahim.one` custom domain. Source generation and actual production publication are verified separately; no DNS or provider migration is required.
 
 ## Current organization and social previews
 
-Founder and current organization links use the public company profile <https://app.agihouse.org/companies/rashik-the-awakening>. The organization entity ID remains stable and the company URL is not a Person alias. Historical project/evidence links remain historical.
+Founder and current organization links use the public company profile <https://www.agihouse.org/companies/rashik-the-awakening>. The organization entity ID remains stable and the company URL is not a Person alias. Historical project/evidence links remain historical.
 
 The author/source strip is compact so that the homepage remains an interactive experiment. Each site has a distinct preview identity. Approved local JPEG assets use 1200×630 Open Graph images and separate 1200×600 X large-card images with dated content hashes, type, dimensions and alt text. The complete generated artwork and original portrait are preserved without generative face changes. Social platforms control rendering and cached shares; a square publishing asset is not an automatically selected URL card.
 
 The identity hub's Pages `_headers` includes response-level `Cache-Control: no-transform`, preventing Cloudflare from injecting an email decoder into otherwise script-free HTML. This does not change zone-wide security, other hostnames, DNS, or the main portfolio.
+
+## Phase 1 static hygiene — December 11, 2026
+
+The builder publishes baZar.rashik as an archived project reference without an active retired-domain link. Recovery templates under `tools/identity-hub-original/` remain immutable. The identity WebSite declares English and Bengali consistently, and its English ProfilePage uses `/#profile-en` in HTML and JSON. Current AI-reader prefixes distinguish the review date from the historical narrative capture; both short and full files retain every exact wallet tuple, note and record order for compatibility. Counts are derived from the frozen wallet, whose original JSON bytes are copied unchanged.
+
+Both www AI-reader prefixes describe the bounded browser-local Living Field experiment without modifying its hero, markup, CSS, JavaScript, export or replay behavior. The id builder emits a script-free, `noindex,follow` top-level `404.html`, outside the sitemap. A static bundle cannot prove the provider's missing-path status: verify a real HTTP 404 after publication. The identity `_headers` no-transform, security and MIME rules remain unchanged; managed edge robots policy is a separate provider check.
+
+## Source-backed Bangladesh and research companions
+
+Six static companion routes are built from `data/seo-pages.json` and `data/public-work-evidence.json`, with per-page publication gates. They remain separate from the homepage Living Field and from the bilingual identity directory. Published records alone enter the shared sitemap and both AI-reader summaries. No runtime backend, forms, payments, calendar, new analytics or external rendering assets are added.
+
+```sh
+python3 tools/build_seo_pages.py
+python3 tools/build_identity.py --www --id-output /home/ubuntu/identity-static-site
+python3 tools/validate_identity.py --id-output /home/ubuntu/identity-static-site
+python3 tools/validate_seo_pages.py
+python3 tools/build_seo_pages.py --check
+```
+
+CI verifies source/output parity, the exact 37-record wallet, protected experience assets, both build orders, 93 Living Field browser checks and 12 JavaScript-disabled desktop/mobile companion scenarios. `BACKLINK_PLAYBOOK.md` is an execution plan, not a record of acquired links or completed external outreach. Original DOI records, owner-reported regional context and proposed methodology remain explicitly distinct. Live release verification is separate from local generation and tests.

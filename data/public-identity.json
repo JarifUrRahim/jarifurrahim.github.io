@@ -160,13 +160,14 @@
   "relatedReferences": [
     {
       "label": "Rashik - The Awakening",
-      "url": "https://app.agihouse.org/companies/rashik-the-awakening",
+      "url": "https://www.agihouse.org/companies/rashik-the-awakening",
       "kind": "public company profile; organization reference, not a Person sameAs alias"
     },
     {
       "label": "baZar.rashik",
-      "url": "https://bazar.rashik.org/",
-      "kind": "related project, not a Person sameAs alias"
+      "kind": "related project, not a Person sameAs alias",
+      "status": "archived",
+      "provenance": "Historical project reference retained from the identity recovery snapshot. Its retired destination is not published as an active link."
     },
     {
       "label": "Google Business reference",
@@ -185,10 +186,17 @@
     "profile": "https://campus.buildclub.ai/profiles/019d4032-dc8e-7b58-be7a-706c9d78b008",
     "eventUrl": "https://luma.com/sfwrow5g",
     "eventLabel": "Build Club Khulna kickoff — published schedule: December 10, 2026, 10:00 AM–12:00 PM Asia/Dhaka",
-    "eventBoundary": "The published schedule is retained as a dated source record. It is not proof that the event occurred or that attendance was completed."
+    "eventBoundary": "The published schedule is retained as a dated source record. It is not proof that the event occurred or that attendance was completed.",
+    "titleBn": "সিটি লিড — Build Club Khulna",
+    "descriptionBn": "মালিকের দেওয়া তথ্য অনুযায়ী, তিনি Build Club Khulna-র সিটি লিড হিসেবে যুক্ত হয়েছেন। এটি কমিউনিটির ভূমিকার প্রেক্ষাপট; সনদ, চাকরি, পুরস্কার বা পরামর্শসেবার অনুমোদনের দাবি নয়।",
+    "eventLabelBn": "Build Club Khulna kickoff — প্রকাশিত সময়সূচি: ১০ ডিসেম্বর ২০২৬, সকাল ১০টা–দুপুর ১২টা, Asia/Dhaka",
+    "eventBoundaryBn": "প্রকাশিত সময়সূচি তারিখসহ উৎস-রেকর্ড হিসেবে রাখা হয়েছে। এটি অনুষ্ঠান হয়েছে বা অংশগ্রহণ সম্পন্ন হয়েছে—এমন প্রমাণ নয়।"
   },
   "evidenceBoundary": "This owner-maintained directory links public identity and source records. Profiles, community badges and user-uploaded wallet records do not automatically establish formal certification, employment, awards or endorsement. Google independently controls its identity displays, eligibility, indexing and ranking.",
-  "organizationUrl": "https://app.agihouse.org/companies/rashik-the-awakening",
+  "evidenceBoundaryBn": "মালিক-রক্ষণাবেক্ষিত এই নির্দেশিকায় প্রকাশ্য পরিচয় ও উৎস-রেকর্ডের লিংক রয়েছে। প্রোফাইল, কমিউনিটি ব্যাজ ও ব্যবহারকারীর আপলোড করা ওয়ালেট রেকর্ড নিজে থেকে আনুষ্ঠানিক সনদ, চাকরি, পুরস্কার বা অনুমোদন প্রতিষ্ঠা করে না। Google স্বাধীনভাবে পরিচয় প্রদর্শন, যোগ্যতা, ইনডেক্সিং ও র‍্যাঙ্কিং নিয়ন্ত্রণ করে।",
+  "milestoneBoundary": "These owner-described milestones provide biographical context. They are not independent employment, attendance or degree-completion verification.",
+  "milestoneBoundaryBn": "মালিকের বর্ণিত এই সময়-চিহ্নগুলো জীবনীমূলক প্রেক্ষাপট দেয়। এগুলো চাকরি, উপস্থিতি বা ডিগ্রি সম্পন্ন হওয়ার স্বাধীন যাচাই নয়।",
+  "organizationUrl": "https://www.agihouse.org/companies/rashik-the-awakening",
   "socialImages": {
     "main": {
       "og": "/assets/main-og-20261211-0e46326a9d.jpg",

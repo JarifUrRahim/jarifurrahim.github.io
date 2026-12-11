@@ -10,15 +10,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - name: Install validator dependency
         run: python -m pip install beautifulsoup4 Pillow
+      - name: Build source-backed Bangladesh and research pages
+        run: python tools/build_seo_pages.py
       - name: Rebuild static identity documents
         run: python tools/build_identity.py --www
       - name: Validate identity, schema and every wallet source
         run: python tools/validate_identity.py
+      - name: Validate SEO pages, source boundaries and deterministic builds
+        run: python tools/validate_seo_pages.py
       - name: Validate rebuilt field-test JavaScript syntax
         run: python tools/check_experience_syntax.py
       - uses: actions/setup-node@v4
@@ -39,5 +45,6 @@ jobs:
           export CHROMIUM_PATH=$(node -e 'console.log(require(process.env.PLAYWRIGHT_PATH).chromium.executablePath())')
           export TEST_ARTIFACT_DIR=/tmp/living-field-results
           node tools/check_living_field.cjs
+          node tools/check_seo_pages.cjs
       - name: Require committed output to match source
         run: git diff --exit-code

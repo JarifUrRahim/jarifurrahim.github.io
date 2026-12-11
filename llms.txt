@@ -4,7 +4,7 @@
 
 Canonical page: https://www.jarifurrahim.one/
 
-This is a single-page portfolio experience. It foregrounds the visitor's journey through a cognitive-systems model rather than a long biography. Its interactive model includes six stages: question, signal, model, interface, feedback, and impact. The stages are a design lens, not a claim that every system follows one universal formula.
+The homepage is a portfolio experience with separate static identity and credential source pages. It foregrounds the visitor's journey through a cognitive-systems model rather than a long biography. Its interactive model includes six stages: question, signal, model, interface, feedback, and impact. The stages are a design lens, not a claim that every system follows one universal formula.
 
 The page also contrasts a photograph and a stylized portrait of the architect as an exercise in perspective: an image reveals a frame, not the whole person. Each image has an expandable note.
 
@@ -27,6 +27,10 @@ The page also contrasts a photograph and a stylized portrait of the architect as
 
 Project summaries here are concise signposts. Follow each linked source for its own scope, evidence, and limitations. Structured data and agent-readable files describe the page; they do not guarantee crawling, indexing, ranking, citations, or independent validation.
 
+## Living Field — local learning-path experiment
+The Living Field is an authored local learning-path experiment. Visitors can change signal noise, connect or disconnect human feedback, select the six stages and choose Quiet or Explore. Its rules illustrate a reversible next step, clarification or an unresolved route; they do not assess a person or predict behavior. The worked example remains readable without JavaScript. A downloadable SVG and replay fragment contain bounded scene settings, not personal data. State stays in browser memory; no API or upload is added.
+Source section: https://www.jarifurrahim.one/#living-field
+
 ## Independent identity continuity
 - Owner: G. K. M. Jarif Ur Rahim
 - Canonical Person identifier: https://jarifurrahim.one/#person
@@ -36,7 +40,7 @@ Project summaries here are concise signposts. Follow each linked source for its 
 - Wallet JSON snapshot: https://www.jarifurrahim.one/credential-wallet.json
 - Contact: rashik@jarifurrahim.one; WhatsApp https://wa.me/8801973843752
 - Working title: Cognitive System Architect and Engineer — owner-described professional positioning.
-- Organization: Rashik - The Awakening — https://app.agihouse.org/companies/rashik-the-awakening — public company profile
+- Organization: Rashik - The Awakening — https://www.agihouse.org/companies/rashik-the-awakening — public company profile
 - Philosophy: Reconnecting Intelligence With The Soul
 - Updated: 2026-12-11
 This static site does not need the main Manus portfolio, its database or login to render identity facts. It is not a full portfolio mirror and does not guarantee indexing, rankings, AI citations or preservation of the main site's URLs during outages.
@@ -74,12 +78,28 @@ The owner reports being onboarded as City Lead for Build Club Khulna. This is co
 The published schedule is retained as a dated source record. It is not proof that the event occurred or that attendance was completed.
 
 ## Related organization and action references
-- Rashik - The Awakening: https://app.agihouse.org/companies/rashik-the-awakening — public company profile; organization reference, not a Person sameAs alias
-- baZar.rashik: https://bazar.rashik.org/ — related project, not a Person sameAs alias
+- Rashik - The Awakening: https://www.agihouse.org/companies/rashik-the-awakening — public company profile; organization reference, not a Person sameAs alias
+- baZar.rashik — archived project — related project, not a Person sameAs alias. Historical project reference retained from the identity recovery snapshot. Its retired destination is not published as an active link.
 - Google Business reference: https://www.google.com/search?kgmid=/g/11p329z6ck — business/service reference; Google controls presentation
 - Google review action: https://g.page/r/CUuiNcpHuEUoEBM/ — review action only; excluded from Person sameAs
 
 This owner-maintained directory links public identity and source records. Profiles, community badges and user-uploaded wallet records do not automatically establish formal certification, employment, awards or endorsement. Google independently controls its identity displays, eligibility, indexing and ranking.
+
+## Static work and research companions
+- AI Systems & Human-Centered Work in Bangladesh | G.K.M. Jarif Ur Rahim: https://www.jarifurrahim.one/bangladesh-ai/ — Explore human-centered AI systems in Bangladesh: practical workflow choices, regional learning records, research sources and clear evidence boundaries.
+- AI Consulting & Agentic Workflows in Bangladesh | G.K.M. Jarif Ur Rahim: https://www.jarifurrahim.one/ai-consulting-bangladesh/ — Share an AI workflow situation in Bangladesh. Review task fit, data boundaries, human approval and prototype evidence before discussing an implementation.
+- Hands-on AI Workshops in Jashore | G.K.M. Jarif Ur Rahim: https://www.jarifurrahim.one/ai-training/jashore/ — Read the Jashore Build Club kickoff source and try a mobile-first prompting and slide exercise with Gemini or Meta AI, with clear verification limits.
+- AI Learning & Institutional Workshops in Khulna | G.K.M. Jarif Ur Rahim: https://www.jarifurrahim.one/ai-training/khulna/ — Explore Khulna chapter and institutional AI learning context, an owner-reported lab record, and a practical guide to supervised group exercises.
+- Corporate & Institutional AI Training for Dhaka Teams | G.K.M. Jarif Ur Rahim: https://www.jarifurrahim.one/ai-training/dhaka/ — Prepare a remote AI learning inquiry for a Dhaka team: workplace task examples, privacy boundaries, human review and an institutional briefing checklist.
+- AI Ethics, Human Agency & Publications | G.K.M. Jarif Ur Rahim: https://www.jarifurrahim.one/research/ — Find original RIWS and Ruh Doctrine sources: two distinct book releases and two preprints, with exact titles, dates, versions, DOI citations and limitations.
+Source-backed companion pages are distinct from this identity directory. Publication and community claims retain their individual evidence boundaries.
+
+## Original publication reference metadata
+- Reconnecting Intelligence With The Soul: Agency, Responsibility, and System Design in the Age of AI — Book — 2026-08-12 — v1 — https://zenodo.org/records/21895928 — DOI 10.5281/zenodo.21895928
+- Reconnecting Intelligence With The Soul: A Foundational Framework for the Convergence of Consciousness, Knowledge, and Artificial Intelligence — ScholarlyArticle — 2026-03-03 — V1 — https://doi.org/10.5281/zenodo.18843249 — DOI 10.5281/zenodo.18843249
+- The Ruh Doctrine v2: Consciousness, Free Will, and the Philosophical Bridge Between Tawhid and Trinitarian Unity — ScholarlyArticle — 2026-03-02 — V2 — https://doi.org/10.5281/zenodo.18842100 — DOI 10.5281/zenodo.18842100
+- Reconnecting Intelligence With The Soul: Witness, Embodiment & Transformed Action — Book — 2026-08-13 — Version 2.0 — https://zenodo.org/records/21925197 — DOI 10.5281/zenodo.21925197
+The two books are separate releases. Papers are conceptual preprints; repository publication is not peer review or scientific validation.
 
 ## Credential.net wallet source records
 - Original public wallet: https://www.credential.net/profile/jarifurrahim/wallet

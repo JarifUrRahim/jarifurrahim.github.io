@@ -1,0 +1,324 @@
+{
+  "version": 1,
+  "host": "https://www.jarifurrahim.one",
+  "pages": [
+    {
+      "path": "/bangladesh-ai/",
+      "status": "published",
+      "publishReason": "Approved national architecture scope with distinct decision guide, local authored illustration and publication navigation.",
+      "intent": "AI systems architecture and human-centered work in Bangladesh; national navigation hub",
+      "title": "AI Systems & Human-Centered Work in Bangladesh | G.K.M. Jarif Ur Rahim",
+      "description": "Explore human-centered AI systems in Bangladesh: practical workflow choices, regional learning records, research sources and clear evidence boundaries.",
+      "h1": "AI systems & human-centered work in Bangladesh",
+      "answer": "AI systems architecture connects a real problem with tools, information, decision rules and human review. This Bangladesh-focused hub brings together G.K.M. Jarif Ur Rahim’s interactive cognitive-engineering work, public research and community-learning records. It separates authored illustrations, working prototypes, published ideas and documented activities so you can inspect the source behind each claim.",
+      "modified": "2026-12-11",
+      "sources": ["living-field", "jashore-kickoff", "riws-preprint"],
+      "sections": [
+        {
+          "id": "choose-a-start",
+          "heading": "Start with the task, not the tool",
+          "paragraphs": ["A useful first question is: what decision or repeated task needs help? If the difficulty is explaining an idea, start with a small learning exercise. If several people pass information between tools, map the workflow. If the question concerns agency or responsibility, inspect the conceptual research before treating it as an implementation rule."],
+          "table": {
+            "caption": "Different approaches answer different questions",
+            "headers": ["Approach", "Real task", "Human review", "Evidence or output"],
+            "rows": [
+              ["Prompt workshop", "Explain an idea in slides", "Check facts and revise wording", "A prompt and reviewed slide draft"],
+              ["Workflow inquiry", "Route an incoming request", "Approve sensitive actions", "A process map and review boundaries"],
+              ["Research reading", "Examine human agency", "Critique claims and assumptions", "An identified conceptual work and DOI"],
+              ["Living Field", "Explore a next-step rule", "Interpret the illustration cautiously", "Browser-local scene, not a personal score"]
+            ]
+          }
+        },
+        {
+          "id": "small-system",
+          "heading": "Try a reversible systems exercise",
+          "paragraphs": ["Summarize a public meeting agenda. Write the intended reader, source and person responsible for approval. Compare each statement with the input and record one correction. Keep the original so the experiment can be undone.", "The Living Field illustrates noise, human feedback and a reversible next step. It is an authored learning model, not a psychological test, validated assessment or prediction of your behavior."],
+          "links": [{"path": "/#living-field", "label": "Explore the existing Living Field"}]
+        },
+        {
+          "id": "regional-context",
+          "heading": "Regional learning and source context",
+          "paragraphs": ["The public Build Club Khulna kickoff listing names a Jashore venue and prompting and slide-creation topics. The Jashore page explains that source; Khulna covers chapter and institutional-learning context. Dhaka has a separate workplace briefing guide for remote institutional inquiries, not a claim of an office or completed local engagements."],
+          "links": [{"path": "/ai-training/jashore/", "label": "Jashore hands-on learning record"}, {"path": "/ai-training/khulna/", "label": "Khulna community and institutional context"}, {"path": "/ai-training/dhaka/", "label": "Dhaka team inquiry checklist"}]
+        },
+        {
+          "id": "concepts-and-limits",
+          "heading": "Published ideas are not validated measurements",
+          "paragraphs": ["RIWS means Reconnecting Intelligence With The Soul in the identified foundational preprint. Its conceptual discussion of agency can inform questions about who remains responsible for a system; it does not prove an automation outcome. Weight of Value is a proposed methodology name only: an owner-approved definition, scope and validation are pending. No numerical scoring test is offered here."]
+        }
+      ],
+      "faq": [
+        {"question": "Is AI systems architecture the same as learning to prompt?", "answer": "No. Prompting is one task-level skill. Systems architecture also considers information flow, tool boundaries, human approval and what to do when a result is uncertain. Choose a learning exercise for a single skill and a workflow inquiry for a multi-step process."},
+        {"question": "Does this hub offer AI trainer jobs or model-training work?", "answer": "No. These pages concern human learning, workflow design and conceptual research. They are not recruitment pages for RLHF, data annotation or model evaluation, and do not describe training a machine-learning model."},
+        {"question": "What counts as evidence on this site?", "answer": "Original publication records identify books and preprints. The Luma listing supports its named hosts, venue and topics. Owner-reported roles and prototypes are labelled separately; none automatically proves attendance, client outcomes or independent endorsement."}
+      ],
+      "related": ["/ai-consulting-bangladesh/", "/research/"]
+    },
+    {
+      "path": "/ai-consulting-bangladesh/",
+      "status": "published",
+      "publishReason": "Approved request-first workflow inquiry scope, with human-review checklist and clearly bounded public prototype context.",
+      "intent": "AI consulting and agentic workflow inquiry for Bangladesh teams",
+      "title": "AI Consulting & Agentic Workflows in Bangladesh | G.K.M. Jarif Ur Rahim",
+      "description": "Share an AI workflow situation in Bangladesh. Review task fit, data boundaries, human approval and prototype evidence before discussing an implementation.",
+      "h1": "AI consulting & agentic workflows in Bangladesh",
+      "answer": "AI workflow consulting starts by understanding a repeated task, the information it uses and who must review the result. This Bangladesh-focused inquiry page outlines a human-reviewed approach for teams considering AI assistance. AgentOS is linked as public prototype context, not a completed client deployment; the next step is to share your situation, not book a package.",
+      "modified": "2026-12-11",
+      "sources": ["agentos-prototype", "living-field", "riws-book-01"],
+      "sections": [
+        {
+          "id": "situation-fit",
+          "heading": "Which situation is worth discussing?",
+          "paragraphs": ["Start with inconsistent requests, repeated explanations or first-pass summaries. Describe the process before naming a tool; a template or spreadsheet may solve it without an agent.", "Use public or synthetic examples. Never send passwords, customer records, staff files or confidential contracts in an opening message."]
+        },
+        {
+          "id": "reviewed-workflow",
+          "heading": "Map the workflow and its stop points",
+          "table": {
+            "caption": "A discussion framework, not a promised implementation",
+            "headers": ["Stage", "Question", "Human boundary"],
+            "rows": [
+              ["Intake", "What input and permission are needed?", "A person approves the data scope"],
+              ["Draft", "What can a model propose?", "No automatic public sending"],
+              ["Check", "Which source supports each claim?", "Reviewer accepts, corrects or rejects"],
+              ["Act", "Does the next step change a record?", "Explicit approval before consequential action"],
+              ["Recover", "What happens after an error?", "Keep a manual path and reversible state"]
+            ]
+          },
+          "paragraphs": ["For example, a synthetic inquiry can become a draft category and reply. A reviewer checks the interpretation and wording before anything is sent. This is a proposed exercise, not a reported client result."]
+        },
+        {
+          "id": "choose-an-approach",
+          "heading": "Template, assistant or agent?",
+          "list": ["Use a template when inputs and wording are predictable; it is easier to inspect and maintain.", "Use an assistant when a person supplies context, checks a draft and stays in control of the task.", "Consider an agent only when several steps need coordination and permissions, logging, stop conditions and recovery can be specified."],
+          "paragraphs": ["Compare errors, omissions and review effort with the manual method. More autonomy is not automatically better."]
+        },
+        {
+          "id": "prototype-not-proof",
+          "heading": "Inspect the prototype; keep claims separate",
+          "paragraphs": ["The portfolio links AgentOS as prototype context, not proof of production deployment, audited security or commercial outcomes. The Living Field is an authored feedback illustration, not a deployment record.", "Weight of Value is a proposed methodology name. Its owner-approved definition, scope and validation remain pending; it is not a public assessment or numerical scoring test."]
+        },
+        {
+          "id": "inquiry-brief",
+          "heading": "Bring a small, non-sensitive brief",
+          "list": ["Describe one task, its current owner and the repeated difficulty.", "Provide a synthetic input and the output you would consider useful.", "Identify what must never be automated or shared with an external tool.", "Name the reviewer and the fallback if a draft is wrong."],
+          "paragraphs": ["Discuss learning or workflows. No form, calendar or automatic confirmation."]
+        }
+      ],
+      "faq": [
+        {"question": "Can an AI agent send messages or change records without review?", "answer": "That should not be the starting assumption. Identify the consequence of each action, permissions and recovery path first. This page proposes explicit human approval for consequential actions and a manual fallback rather than unrestricted autonomy."},
+        {"question": "Is AgentOS evidence of completed consulting work?", "answer": "No. AgentOS is public prototype context linked by the portfolio. A repository does not establish a client deployment, security audit, business outcome or reliability guarantee."},
+        {"question": "What should I share in the first inquiry?", "answer": "Share one task, the current process, a synthetic example and the review boundary. Do not send private customer data, credentials or confidential files. The conversation begins with fit and constraints rather than selecting a public package."}
+      ],
+      "related": ["/bangladesh-ai/", "/ai-training/dhaka/", "/ai-training/jashore/"]
+    },
+    {
+      "path": "/ai-training/jashore/",
+      "status": "published",
+      "publishReason": "Verified public Luma host, venue and topics plus original mobile-first practice guide; no schedule or completion claim.",
+      "intent": "Hands-on AI learning in Jashore / Jessore; public event source and mobile-first prompting",
+      "title": "Hands-on AI Workshops in Jashore | G.K.M. Jarif Ur Rahim",
+      "description": "Read the Jashore Build Club kickoff source and try a mobile-first prompting and slide exercise with Gemini or Meta AI, with clear verification limits.",
+      "h1": "Hands-on AI learning in Jashore",
+      "answer": "The public Build Club Khulna kickoff listing names Jashore as its venue and describes prompting and hands-on slide creation with Gemini and Meta AI. G.K.M. Jarif Ur Rahim is listed as a host alongside Annie Liao. This page connects that source with a mobile-first practice guide; it does not claim verified attendance or event completion.",
+      "modified": "2026-12-11",
+      "sources": ["jashore-kickoff", "riws-book-01"],
+      "sections": [
+        {
+          "id": "public-record",
+          "heading": "What the public Jashore listing establishes",
+          "paragraphs": ["The listing is presented by Build Club and names NGO Forum for Public Health, Jashore Regional Office as the venue. Its topics include prompting basics, hands-on slides using free Gemini and Meta AI, and networking. The chapter name is Build Club Khulna; that does not change the stated Jashore venue.", "The inspected public text did not verify exact date and time. Registration indicators and seat limits are not actual attendance. This page therefore makes no completed-event or participant-count claim and uses no Event or Course schema. Naming a venue is not institutional endorsement."]
+        },
+        {
+          "id": "mobile-practice",
+          "heading": "Practice: explain one idea from your phone",
+          "paragraphs": ["Use a public topic you know, such as safe drinking water or a college-club introduction. Write a short source note yourself. Ask an available Gemini or Meta AI interface to draft a three-slide outline for a beginner audience; interface access and capabilities can change."],
+          "list": ["State the audience, purpose and three-slide limit in the prompt.", "Paste only your non-sensitive source note; ask the tool not to invent figures or references.", "Check each proposed fact against the note and remove unsupported claims.", "Rewrite the weakest slide in your own words, then rehearse the explanation without the tool."],
+          "paragraphsAfter": ["A useful output is a reviewed outline and a revised prompt, not a promise that a tool will export a finished presentation. Keep the source note beside the draft."]
+        },
+        {
+          "id": "compare-drafts",
+          "heading": "Compare drafts without treating fluency as accuracy",
+          "table": {
+            "caption": "A learning checklist for a slide draft",
+            "headers": ["Check", "First draft", "Revised draft"],
+            "rows": [
+              ["Facts", "Mark unsupported statements", "Retain only sourced claims"],
+              ["Audience", "Notice unexplained terms", "Use a familiar example"],
+              ["Structure", "Check the main message", "Give each slide one purpose"],
+              ["Ownership", "Notice copied phrasing", "Explain it in your own words"]
+            ]
+          }
+        },
+        {
+          "id": "place-and-next-step",
+          "heading": "Jashore and Jessore: one page, one location",
+          "paragraphs": ["Jashore and Jessore are spelling variants for the same location, covered on one URL. For a future discussion, share the audience, devices, language needs and one public practice task.", "Khulna covers chapter and institutional context; Dhaka has a workplace privacy checklist. Neither establishes completed delivery."]
+        }
+      ],
+      "faq": [
+        {"question": "Was the Build Club Khulna kickoff venue in Jashore?", "answer": "Yes. The public Luma listing names NGO Forum for Public Health, Jashore Regional Office as its venue. Build Club Khulna is the chapter name; it should not be substituted for the venue location."},
+        {"question": "Does the listing prove the workshop was completed?", "answer": "No. It supports the named hosts, venue and topics. The inspected text did not verify an exact schedule, attendance or completion, so those claims are not made here."},
+        {"question": "Can the practice guide be used with a mobile device?", "answer": "The exercise is designed around a short source note, a prompt and a reviewed slide outline. It can be attempted from a phone where the relevant tool interface is available; no paid access, export feature or specific current interface is assumed."},
+        {"question": "Is there a separate Jessore workshop page?", "answer": "No. Jashore and Jessore refer to the same location in this guide. One URL covers both spellings without duplicating the content."}
+      ],
+      "related": ["/ai-training/khulna/", "/bangladesh-ai/", "/ai-consulting-bangladesh/"]
+    },
+    {
+      "path": "/ai-training/khulna/",
+      "status": "published",
+      "publishReason": "Distinct chapter remit, institutional lab planning utility and explicitly owner-reported biography; Jashore venue remains separate.",
+      "intent": "Khulna community-learning and institutional AI workshop inquiry",
+      "title": "AI Learning & Institutional Workshops in Khulna | G.K.M. Jarif Ur Rahim",
+      "description": "Explore Khulna chapter and institutional AI learning context, an owner-reported lab record, and a practical guide to supervised group exercises.",
+      "h1": "AI learning & institutional workshops in Khulna",
+      "answer": "Khulna’s context on this site is community and institutional AI learning, not a relabelled Jashore event venue. G.K.M. Jarif Ur Rahim reports a Build Club Khulna City Lead role and a MIST Khulna learning activity. This page separates those owner-reported accounts from the public kickoff listing and offers a supervised group-practice planning guide.",
+      "modified": "2026-12-11",
+      "sources": ["khulna-chapter", "mist-lab", "jashore-kickoff"],
+      "sections": [
+        {
+          "id": "chapter-context",
+          "heading": "Chapter context is not venue evidence",
+          "paragraphs": ["The owner reports being onboarded as City Lead for Build Club Khulna. The linked Build Club Campus profile provides public community context; it is not proof of employment, certification or endorsement of consulting work.", "The public kickoff listing uses the Khulna chapter name but names a Jashore venue. Its prompting and slide-creation topics can inform a learning discussion, while the Jashore page preserves the venue-specific source. No exact event schedule or completion is inferred here."]
+        },
+        {
+          "id": "lab-provenance",
+          "heading": "MIST lab: an owner-reported account",
+          "paragraphs": ["The retained owner-maintained biography reports AI and prompt-engineering activity at Mangrove Institute of Science and Technology (MIST), Khulna, including an AI project lab with 40 students. That count is owner-reported, not independently verified attendance.", "This is biographical context, not a verified case study, measured learning outcome or institutional endorsement. No student names, participant images or performance figures are published. An institution-confirmed record would be needed to support stronger claims."]
+        },
+        {
+          "id": "supervised-practice",
+          "heading": "Plan a supervised group exercise",
+          "paragraphs": ["Choose a public college notice and ask learners to produce a plain-language explanation for new students. Give everyone the same source, but let groups write different prompts. The activity below is a proposed learning format, not a report of what happened at MIST."],
+          "list": ["Assign a source reader, prompt writer and fact checker; rotate roles on the second attempt.", "Keep personal student records out of the tool. Use invented names if an example needs people.", "Compare the generated explanation with the notice, including dates, requirements and omitted conditions.", "Ask each group to show one error, its correction and the reason for the change."],
+          "paragraphsAfter": ["The teacher reviews the explanation before reuse. The useful artifact is a source-linked draft and a correction log, not a model-generated grade or certification."]
+        },
+        {
+          "id": "formats",
+          "heading": "Community practice versus an institutional lab",
+          "table": {
+            "caption": "Choose a format by responsibility, not by city label",
+            "headers": ["Format", "Suitable focus", "What must be agreed"],
+            "rows": [
+              ["Community practice", "A public task and peer discussion", "Device access, source and facilitator"],
+              ["Institutional lab", "Supervised learning and correction", "Teacher review, consent and assessment boundary"],
+              ["Workflow inquiry", "A repeated organizational process", "Data permissions and action approval"]
+            ]
+          }
+        },
+        {
+          "id": "institution-brief",
+          "heading": "What an institution can bring to an inquiry",
+          "paragraphs": ["Describe the learner level, available devices, language needs and a public example task. Name the supervising teacher and any rules for external tools. Keep the conversation focused on learning needs and safe practice; this page is not a scheduled course or an announcement of a completed institutional partnership."]
+        }
+      ],
+      "faq": [
+        {"question": "Does Build Club Khulna mean the kickoff took place in Khulna?", "answer": "No. The public listing uses Build Club Khulna as its chapter name and names a Jashore venue. Chapter remit and event location are different facts."},
+        {"question": "Is the MIST 40-student lab independently verified?", "answer": "No. The retained owner-maintained biography reports the activity and count. They are explicitly owner-reported, not verified attendance, an outcome or an endorsement by MIST."},
+        {"question": "How should a teacher judge an AI learning exercise?", "answer": "Ask learners to preserve the source, identify an unsupported statement and explain their correction. Review their reasoning and final work directly; do not substitute a model-generated grade for the teacher’s judgment."}
+      ],
+      "related": ["/ai-training/jashore/", "/bangladesh-ai/", "/ai-consulting-bangladesh/"]
+    },
+    {
+      "path": "/ai-training/dhaka/",
+      "status": "published",
+      "publishReason": "Approved remote institutional inquiry scope with substantive workplace privacy exercise, tool-permission comparison and unique organization brief. No Dhaka office, onsite availability or client-history claim.",
+      "intent": "Remote corporate and institutional AI learning inquiry for Dhaka teams",
+      "title": "Corporate & Institutional AI Training for Dhaka Teams | G.K.M. Jarif Ur Rahim",
+      "description": "Prepare a remote AI learning inquiry for a Dhaka team: workplace task examples, privacy boundaries, human review and an institutional briefing checklist.",
+      "h1": "Corporate & institutional AI learning for Dhaka teams",
+      "answer": "Dhaka teams can use this page to prepare a remote institutional AI learning inquiry around a real workplace task. The focus is privacy, source checking and human approval, with a practical brief for managers. This is an inquiry scope, not evidence of a Dhaka office, past local clients, completed corporate training or confirmed onsite delivery.",
+      "modified": "2026-12-11",
+      "sources": ["living-field", "riws-book-01"],
+      "sections": [
+        {
+          "id": "workplace-task",
+          "heading": "Choose a task with a safe practice boundary",
+          "paragraphs": ["Choose an internal explanation, public-policy summary or meeting brief with an identifiable reviewer. Do not start with personnel decisions, financial approvals or whole-organization automation.", "Remove names, identifiers and confidential attachments. If redaction changes meaning, create a synthetic scenario. An inquiry needs the problem’s shape, not sensitive records."]
+        },
+        {
+          "id": "privacy-exercise",
+          "heading": "Practice: a meeting brief without private records",
+          "list": ["Invent a short meeting note with fictional participants and a clearly marked unresolved question.", "Ask for a summary separating decisions, suggested actions and missing information.", "Check that the draft does not turn a suggestion into an approval or invent an owner.", "Rewrite the draft, then ask a colleague to explain which lines need human confirmation."],
+          "paragraphs": ["Keep the synthetic note and corrected draft together. The exercise tests careful reading and review, not employee performance or a validated AI skill score. Do not send the draft automatically to staff or customers."]
+        },
+        {
+          "id": "tool-boundaries",
+          "heading": "Compare tool access before practice",
+          "table": {
+            "caption": "Questions for the organization’s policy owner",
+            "headers": ["Tool context", "First question", "Safe starting material"],
+            "rows": [
+              ["Public consumer interface", "Does policy allow this tool?", "Public or synthetic text only"],
+              ["Organization-approved workspace", "Which data and retention rules apply?", "Only material the policy permits"],
+              ["Existing internal process", "Can a template solve this first?", "The current non-AI method"]
+            ]
+          },
+          "paragraphs": ["A workspace label alone is not proof of confidentiality. Confirm access, data-use rules, retention and who can approve a tool. The learning discussion should respect the organization’s policy rather than make promises about an external provider."]
+        },
+        {
+          "id": "manager-brief",
+          "heading": "An institutional brief a manager can actually use",
+          "list": ["Team and roles: who drafts, reviews and approves the work?", "Task: what single output is currently difficult, and for which reader?", "Data boundary: what categories must remain outside external tools?", "Access: which tools and devices are already authorized?", "Review: what source and acceptance checklist will a person use?", "Delivery constraint: what language, accessibility and remote participation needs matter?"],
+          "paragraphs": ["Remote inquiry only. Onsite unconfirmed; no public schedule, service selector or booking confirmation."]
+        },
+        {
+          "id": "what-this-is-not",
+          "heading": "Workplace learning is different from implementation",
+          "paragraphs": ["Drafting practice is a learning task. System connections and actions on records require permissions and recovery; use the consulting page for that discussion. The book provides conceptual responsibility context, not a training credential or delivery record."]
+        }
+      ],
+      "faq": [
+        {"question": "Is there a Dhaka office or a record of completed Dhaka client training?", "answer": "No such claim is made here. This page provides a remote institutional inquiry scope and a workplace briefing guide. It does not establish a Dhaka office, local client history or completed corporate engagements."},
+        {"question": "Should our team send real workplace files in the first message?", "answer": "No. Describe the task and provide a synthetic example. Keep customer, staff and confidential organizational records out of the initial message, and identify the person responsible for your data and tool policy."},
+        {"question": "Can we request onsite delivery or choose a session from a calendar?", "answer": "Start with a remote institutional inquiry. Onsite feasibility is a separate discussion and is not confirmed by this page. There is no public calendar or session-selection process here."}
+      ],
+      "related": ["/ai-consulting-bangladesh/", "/bangladesh-ai/", "/research/"]
+    },
+    {
+      "path": "/research/",
+      "status": "published",
+      "publishReason": "Four distinct source-verified publications with exact titles, original dates, versions, DOI citations and conceptual limitations.",
+      "intent": "AI ethics, human agency and exact RIWS book/preprint source navigation",
+      "title": "AI Ethics, Human Agency & Publications | G.K.M. Jarif Ur Rahim",
+      "description": "Find original RIWS and Ruh Doctrine sources: two distinct book releases and two preprints, with exact titles, dates, versions, DOI citations and limitations.",
+      "h1": "AI ethics, human agency & publications",
+      "answer": "This research guide identifies two RIWS book releases and two conceptual preprints by G.K.M. Jarif Ur Rahim, with original titles, dates, versions and DOI links. It separates books from scholarly preprints and published proposals from validated findings. Use the original records for publication claims and the reading site for full-text navigation, rather than citing this summary as independent validation.",
+      "modified": "2026-12-11",
+      "sources": ["riws-book-01", "riws-book-20", "riws-preprint", "ruh-preprint"],
+      "publicationIds": ["riws-book-01", "riws-book-20", "riws-preprint", "ruh-preprint"],
+      "sections": [
+        {
+          "id": "reading-lens",
+          "heading": "Read for contribution, then question the claim",
+          "paragraphs": ["These works explore agency, responsibility, consciousness and philosophy. RIWS is the published abbreviation for Reconnecting Intelligence With The Soul; no separate RWIS framework is established here.", "Identify each proposition, its assumptions and evidence that could challenge it. Philosophical discussion may frame a design question without measuring consciousness or proving software safety."]
+        },
+        {
+          "id": "publication-types",
+          "heading": "Book release, preprint and finding are different",
+          "table": {
+            "caption": "How to interpret the publication records",
+            "headers": ["Record", "What it identifies", "What it does not establish"],
+            "rows": [
+              ["Book", "A distinct title, edition and release", "Automatic peer review"],
+              ["Preprint", "A deposited conceptual paper and version", "Peer-reviewed acceptance"],
+              ["DOI", "A persistent publication identifier", "Scientific validation or endorsement"]
+            ]
+          },
+          "paragraphs": ["Edition 2.0 continues Edition 0.1 as a separate book; it does not replace it. The Ruh Doctrine record explicitly states that it is not peer reviewed. Neither preprint is presented here as peer-reviewed research."]
+        },
+        {
+          "id": "practical-question",
+          "heading": "Bring one question back to practical work",
+          "paragraphs": ["Who may accept, reject or revise an AI suggestion? Write an approval boundary for one low-risk task. This is a reading exercise, not a reported experimental result; the national and consulting hubs connect it to practical review."]
+        }
+      ],
+      "faq": [
+        {"question": "Are these preprints peer reviewed?", "answer": "They are identified here as conceptual preprints, not peer-reviewed findings. The original Ruh Doctrine record explicitly says it is not peer reviewed. A Zenodo deposit or DOI alone does not establish peer-reviewed acceptance."},
+        {"question": "Does Book Edition 2.0 replace Edition 0.1?", "answer": "No. They are separate releases with different titles, publication dates and DOIs. The original Edition 2.0 record describes continuation without revising, reordering or replacing Edition 0.1."},
+        {"question": "Which source should a researcher cite?", "answer": "Cite the original DOI record for the specific book or preprint, preserving its title, creator, date and version. Cite this page only for its owner-maintained navigation or summary, not as independent confirmation of the work’s claims."}
+      ],
+      "related": ["/bangladesh-ai/", "/ai-consulting-bangladesh/"]
+    }
+  ]
+}
