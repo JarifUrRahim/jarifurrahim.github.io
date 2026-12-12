@@ -209,12 +209,19 @@ class IdentityRegression(unittest.TestCase):
         for page, host, path in self.pages:
             s = soup(page)
             directory = ROOT if host.startswith('https://www.') else ID_OUTPUT
+            for attribute, keys in [('property', ['og:type','og:title','og:description','og:url','og:site_name','og:image','og:image:secure_url','og:image:type','og:image:width','og:image:height','og:image:alt']), ('name', ['description','twitter:card','twitter:title','twitter:description','twitter:url','twitter:image','twitter:image:alt'])]:
+                for key in keys:
+                    self.assertEqual(len(s.select(f'meta[{attribute}="{key}"]')), 1, (page,key))
+            self.assertEqual(len(s.select('link[rel="canonical"]')), 1)
+            self.assertEqual(s.select_one('meta[property="og:image:secure_url"]')['content'], s.select_one('meta[property="og:image"]')['content'])
+            self.assertNotEqual(s.select_one('meta[property="og:image"]')['content'], s.select_one('meta[name="twitter:image"]')['content'])
             for selector, dims in [('meta[property="og:image"]',(1200,630)), ('meta[name="twitter:image"]',(1200,600))]:
                 tags = s.select(selector); self.assertEqual(len(tags), 1)
                 src = tags[0]['content']; self.assertTrue(src.startswith(host+'/assets/'))
                 asset = directory/urlsplit(src).path.lstrip('/')
                 self.assertTrue(asset.is_file())
                 self.assertEqual(Image.open(asset).size, dims)
+                self.assertEqual(Image.open(asset).format, 'JPEG')
                 self.assertLess(asset.stat().st_size, 1024*1024)
             self.assertEqual(s.select_one('meta[property="og:image:type"]')['content'], 'image/jpeg')
             self.assertEqual(s.select_one('meta[name="twitter:card"]')['content'], 'summary_large_image')

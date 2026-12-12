@@ -184,7 +184,7 @@ def social_metadata(src, host, path, title, description, kind=None):
     kind = kind or ('identity' if host.startswith('https://id.') else 'experience' if path == '/' else 'main')
     image = host + DATA['socialImages'][kind]['og']
     twitter = host + DATA['socialImages'][kind]['x']
-    alt = {'main': 'G.K.M. Jarif Ur Rahim — Cognitive System Architect; Founder of Rashik - The Awakening; City Lead, Build Club Khulna. Original public portrait.', 'identity': 'Identity & Sources — G.K.M. Jarif Ur Rahim; connected public profiles and credential source records.', 'experience': 'Cognitive Engineering — an interactive field test. Move ideas and explore the system.'}[kind]
+    alt = {'main': 'G.K.M. Jarif Ur Rahim — Cognitive System Architect; Founder of Rashik - The Awakening; City Lead, Build Club Khulna. Original public portrait.', 'identity': 'Identity & Sources — G.K.M. Jarif Ur Rahim; public profiles, research and credential records in a gold and violet source constellation.', 'experience': 'Cognitive Engineering — an interactive field test by G.K.M. Jarif Ur Rahim, with his original portrait and a cyan-violet cosmic network.'}[kind]
     site = 'JarifUrRahim.One — Identity Hub' if host.startswith('https://id.') else 'Cognitive Engineering Field Test'
     values = [('name','description',description),('property','og:type','website' if path == '/credentials/' or kind == 'experience' else 'profile'),('property','og:title',title),('property','og:description',description),('property','og:url',host+path),('property','og:site_name',site),('property','og:image',image),('property','og:image:secure_url',image),('property','og:image:type','image/jpeg'),('property','og:image:width','1200'),('property','og:image:height','630'),('property','og:image:alt',alt),('name','twitter:card','summary_large_image'),('name','twitter:title',title),('name','twitter:description',description),('name','twitter:url',host+path),('name','twitter:image',twitter),('name','twitter:image:alt',alt)]
     for attribute,key,value in values:
@@ -300,7 +300,7 @@ def update_www():
     # The field-test renderer is source-controlled in index.html. Identity builds
     # must not rewrite its observer helpers, motion controls or animation clocks.
     src = src.replace('<a href="/llms.txt">llms.txt</a>', '<a href="/identity/">Identity &amp; sources</a>\n        <a href="/credentials/">Credential records</a>\n        <a href="/identity.json">Identity JSON-LD</a>\n        <a href="/llms.txt">llms.txt</a>') if '<a href="/identity/">Identity &amp; sources</a>' not in src else src
-    src = social_metadata(src, host, '/', 'Cognitive Engineering — Interactive Field Test', 'Move ideas, explore the interactive model and test how purpose, cognition and digital systems connect. An independent field test by G.K.M. Jarif Ur Rahim.')
+    src = social_metadata(src, host, '/', 'Cognitive Engineering — Interactive Field Test', 'Explore a living, interactive field test of cognition, purpose and digital systems by G.K.M. Jarif Ur Rahim.', kind='experience')
     write(ROOT / 'index.html', src)
     for name in ['llms.txt', 'llms-full.txt']:
         old = (ROOT / name).read_text().split('\n## Independent identity continuity')[0]
@@ -404,8 +404,8 @@ def build_id(output):
         page_description = html.unescape(re.search(r'<meta name="description" content="([^"]*)"', src)[1])
         src = src.replace('</head>', '<meta name="robots" content="index,follow,max-image-preview:large">\n</head>')
         social_title = 'Identity & Sources | G.K.M. Jarif Ur Rahim' if language == 'en' else page_title
-        social_description = 'Independent public identity links, source records and work references for G.K.M. Jarif Ur Rahim, founder of Rashik - The Awakening.' if language == 'en' else page_description
-        src = social_metadata(src, host, '/' if language == 'en' else '/bn/', social_title, social_description)
+        social_description = 'Public profiles, research references and dated credential source records for G.K.M. Jarif Ur Rahim.' if language == 'en' else page_description
+        src = social_metadata(src, host, '/' if language == 'en' else '/bn/', social_title, social_description, kind='identity')
         write(output / filename, src)
     # identity.json includes existing public work records as well as the same Person graph.
     base = profile_graph(host, '/')
